@@ -104,7 +104,7 @@ int main() {
         }
         cout << "Processando " << nome << endl;
 
-        const vector<int> corFundo = estimarCorhFundoBGR(img);
+        const vector<int> corFundo = estimarCorFundoBGR(img);
         const auto imagem = CV2vectorvector(img);
         const auto suavizada = suavizarBGR(imagem, METODO_SUAVIZACAO, TAM_SUAVIZACAO);
         const auto binaria = binarizarBGR(suavizada, corFundo, KB, KG, KR);
