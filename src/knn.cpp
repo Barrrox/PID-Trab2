@@ -40,7 +40,8 @@ vector<string> separar(const string& linha) {
 }
 
 // Lê as colunas pedidas, ignorando o ruído (id 0)
-vector<Amostra> carregar_csv(const string& arquivo, const vector<string>& atributos) {
+vector<Amostra> carregar_csv(const string& arquivo, const vector<string>& atributos,
+                             map<int, string>& nomes) {
     ifstream in(arquivo);
     string linha;
     if (!getline(in, linha)) throw runtime_error("nao foi possivel ler " + arquivo);
@@ -54,6 +55,7 @@ vector<Amostra> carregar_csv(const string& arquivo, const vector<string>& atribu
 
     const auto col_id = coluna("id_especie");
     const auto col_imagem = coluna("imagem");
+    const auto col_nome = coluna("nome_especie");
     vector<Amostra> amostras;
     while (getline(in, linha)) {
         const vector<string> campos = separar(linha);
@@ -63,6 +65,7 @@ vector<Amostra> carregar_csv(const string& arquivo, const vector<string>& atribu
         a.classe = stoi(campos[col_id]);
         if (a.classe == 0) continue;
         a.imagem = campos[col_imagem];
+        nomes[a.classe] = campos[col_nome];
         for (const string& nome : atributos) a.atributos.push_back(stod(campos[coluna(nome)]));
         amostras.push_back(a);
     }
@@ -122,7 +125,8 @@ int main(int argc, char** argv) {
         vector<string> atributos(argv + min(argc, 2), argv + argc);
         if (atributos.empty()) atributos = {"pixels_borda"};
 
-        const vector<Amostra> amostras = carregar_csv(arquivo, atributos);
+        map<int, string> nomes; // id -> nome da espécie
+        const vector<Amostra> amostras = carregar_csv(arquivo, atributos, nomes);
         if (amostras.size() < 2) throw runtime_error("sao necessarias ao menos 2 amostras");
 
         // Cada folha é classificada sem ela mesma (ou sem toda a sua imagem) no treino
@@ -144,21 +148,21 @@ int main(int argc, char** argv) {
         }
 
         cout << fixed << setprecision(2) << "Acuracia: " << 100.0 * acertos / amostras.size()
-             << "%\n\nMatriz de confusao (linha = real, coluna = prevista):\n    ";
-        for (const auto& [classe, linha] : confusao) cout << setw(5) << classe;
+             << "%\n\nMatriz de confusao (linha = real, coluna = prevista):\n" << setw(14) << "";
+        for (const auto& [classe, linha] : confusao) cout << setw(14) << nomes[classe];
         cout << "\n";
         for (auto& [real, linha] : confusao) {
-            cout << setw(4) << real;
-            for (const auto& [prevista, ignorado] : confusao) cout << setw(5) << linha[prevista];
+            cout << setw(14) << nomes[real];
+            for (const auto& [prevista, ignorado] : confusao) cout << setw(14) << linha[prevista];
             cout << "\n";
         }
 
         ofstream out("matriz_confusao_knn.csv");
         out << "real/prevista";
-        for (const auto& [classe, linha] : confusao) out << ',' << classe;
+        for (const auto& [classe, linha] : confusao) out << ',' << nomes[classe];
         out << '\n';
         for (auto& [real, linha] : confusao) {
-            out << real;
+            out << nomes[real];
             for (const auto& [prevista, ignorado] : confusao) out << ',' << linha[prevista];
             out << '\n';
         }
