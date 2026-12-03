@@ -1,9 +1,12 @@
 cmake_minimum_required(VERSION 3.10)
 project(ContadorFolhas)
 
-# Força o CMake a buscar bibliotecas estáticas (.lib em vez de .dll)
-set(OpenCV_STATIC ON)
-set(OpenCV_DIR "C:/Users/mathe/opencv/build")
+# Se existir o build local do OpenCV, usa as bibliotecas estáticas (.lib em vez de .dll);
+# senão, o CMake procura o OpenCV instalado no sistema (ex.: MSYS2)
+if(EXISTS "C:/Users/mathe/opencv/build")
+    set(OpenCV_STATIC ON)
+    set(OpenCV_DIR "C:/Users/mathe/opencv/build")
+endif()
 
 # Ativa o padrão C++17 obrigatoriamente
 set(CMAKE_CXX_STANDARD 17)
@@ -27,9 +30,11 @@ add_executable(ContadorFolhas src/main.cpp src/funcoes.cpp)
 add_executable(ContadorFolhasTudo src/main2.cpp src/funcoes.cpp)
 add_executable(Catalogador src/catalogar.cpp src/funcoes.cpp)
 add_executable(Descritores src/descritores.cpp src/funcoes.cpp)
+add_executable(Knn src/knn.cpp)
 
 # Linka com as bibliotecas do openCV (usando PRIVATE para boas práticas)
 target_link_libraries(ContadorFolhas PRIVATE ${OpenCV_LIBS})
 target_link_libraries(ContadorFolhasTudo PRIVATE ${OpenCV_LIBS})
 target_link_libraries(Catalogador PRIVATE ${OpenCV_LIBS})
 target_link_libraries(Descritores PRIVATE ${OpenCV_LIBS})
+target_link_libraries(Knn PRIVATE ${OpenCV_LIBS})

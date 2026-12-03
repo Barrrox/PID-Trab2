@@ -1,6 +1,6 @@
 // K-Nearest Neighbors sobre o CSV de folhas, avaliado por leave-one-out.
 //
-// Compilar: g++ -std=c++17 -O2 -o knn src/knn.cpp
+// Compilar: cmake -B build -G Ninja && cmake --build build --target Knn
 // Uso:      ./knn [--imagem] [csv] [atributo...]
 // --imagem deixa uma foto inteira de fora (padrão: uma folha).
 // A matriz de confusão é salva em matriz_confusao_knn.csv
@@ -8,7 +8,6 @@
 // descritores que acertou todas as folhas: pixels_borda, media_r e hu1 a hu7
 
 #include <algorithm>
-#include <cmath>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
@@ -16,12 +15,14 @@
 #include <sstream>
 #include <string>
 #include <vector>
+#include <opencv2/core.hpp>
+#include <opencv2/ml.hpp>
 
 using namespace std;
 
 // Parâmetros fixos (parametrosKNN.md): StandardScaler + KNeighborsClassifier
-// com n_neighbors=4, weights='distance', metric='minkowski', p=2
-constexpr size_t K = 4;
+// com n_neighbors=4, weights='distance', metric='minkowski', p=2 (distancia euclidiana)
+constexpr int K = 4;
 
 struct Amostra {
     vector<double> atributos;
@@ -74,39 +75,40 @@ vector<Amostra> carregar_csv(const string& arquivo, const vector<string>& atribu
 }
 
 // Z-score com média e desvio calculados somente no treino
-void normalizar(vector<Amostra>& treino, Amostra& teste) {
-    for (size_t d = 0; d < teste.atributos.size(); d++) {
-        double media = 0.0, variancia = 0.0;
-        for (const Amostra& a : treino) media += a.atributos[d];
-        media /= treino.size();
-        for (const Amostra& a : treino) variancia += pow(a.atributos[d] - media, 2);
+void normalizar(cv::Mat& treino, cv::Mat& teste) {
+    for (int d = 0; d < treino.cols; d++) {
+        cv::Scalar media, desvio;
+        cv::meanStdDev(treino.col(d), media, desvio);
+        const double s = desvio[0] == 0.0 ? 1.0 : desvio[0];
 
-        double desvio = sqrt(variancia / treino.size());
-        if (desvio == 0.0) desvio = 1.0;
-
-        for (Amostra& a : treino) a.atributos[d] = (a.atributos[d] - media) / desvio;
-        teste.atributos[d] = (teste.atributos[d] - media) / desvio;
+        treino.col(d).convertTo(treino.col(d), -1, 1.0 / s, -media[0] / s);
+        teste.col(d).convertTo(teste.col(d), -1, 1.0 / s, -media[0] / s);
     }
 }
 
+
+
+
 // Voto dos K vizinhos mais próximos, ponderado por 1/distância euclidiana
-int prever(const vector<Amostra>& treino, const Amostra& teste) {
-    vector<pair<double, int>> vizinhos; // (distancia, classe)
-    for (const Amostra& a : treino) {
-        double soma = 0.0;
-        for (size_t d = 0; d < a.atributos.size(); d++) {
-            soma += pow(a.atributos[d] - teste.atributos[d], 2);
-        }
-        vizinhos.push_back({sqrt(soma), a.classe});
-    }
-    sort(vizinhos.begin(), vizinhos.end());
+// (o KNearest da OpenCV não pondera pela distância, só encontra os vizinhos)
+int prever(const cv::Mat& treino, const vector<int>& classes, const cv::Mat& teste) {
+    cv::Mat amostras, respostas;
+    treino.convertTo(amostras, CV_32F);
+    cv::Mat(classes).convertTo(respostas, CV_32F);
+    const auto knn = cv::ml::KNearest::create();
+    knn->train(amostras, cv::ml::ROW_SAMPLE, respostas);
+
+    cv::Mat consulta, resultado, vizinhos, distancias; // distâncias ao quadrado
+    teste.convertTo(consulta, CV_32F);
+    const int k = min(K, amostras.rows);
+    knn->findNearest(consulta, k, resultado, vizinhos, distancias);
 
     // Havendo distância zero, apenas as correspondências exatas votam
-    const bool ha_exata = vizinhos[0].first == 0.0;
+    const bool ha_exata = distancias.at<float>(0) == 0.0f;
     map<int, double> votos;
-    for (size_t i = 0; i < min(K, vizinhos.size()); i++) {
-        const auto [dist, classe] = vizinhos[i];
-        votos[classe] += ha_exata ? (dist == 0.0) : 1.0 / dist;
+    for (int i = 0; i < k; i++) {
+        const double dist = sqrt(distancias.at<float>(i));
+        votos[static_cast<int>(vizinhos.at<float>(i))] += ha_exata ? (dist == 0.0) : 1.0 / dist;
     }
 
     // Empate: vence o menor id de classe (como no scikit-learn)
@@ -137,16 +139,20 @@ int main(int argc, char** argv) {
         map<int, map<int, int>> confusao; // [real][prevista]
         int acertos = 0;
         for (size_t i = 0; i < amostras.size(); i++) {
-            vector<Amostra> treino;
+            cv::Mat treino;
+            vector<int> classes;
             for (size_t j = 0; j < amostras.size(); j++) {
                 const bool fora = por_imagem ? amostras[j].imagem == amostras[i].imagem : j == i;
-                if (!fora) treino.push_back(amostras[j]);
+                if (fora) continue;
+                treino.push_back(cv::Mat(amostras[j].atributos).reshape(1, 1));
+                classes.push_back(amostras[j].classe);
             }
             if (treino.empty()) throw runtime_error("treino vazio");
-            Amostra teste = amostras[i];
-            normalizar(treino, teste);
+            const Amostra& teste = amostras[i];
+            cv::Mat atual = cv::Mat(teste.atributos, true).reshape(1, 1);
+            normalizar(treino, atual);
 
-            const int prevista = prever(treino, teste);
+            const int prevista = prever(treino, classes, atual);
             confusao[teste.classe][prevista]++;
             if (prevista == teste.classe) acertos++;
         }
