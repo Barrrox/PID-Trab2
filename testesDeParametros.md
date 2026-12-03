@@ -108,6 +108,98 @@ Todas as 85 contêm Hu.
 
 A menor delas é Hu + PB + mR.
 
+### As 85 combinações com 100%
+
+247 de 247 folhas na validação por imagem. **Todas incluem também os 7 momentos de Hu**; a tabela mostra os demais descritores (siglas da seção 3). Elas foram escolhidas nos próprios dados de avaliação, portanto os 100% são otimistas (seção 6).
+
+| Nº | Qtde. além de Hu | Descritores |
+|---|---|---|
+| 1 | 2 | PB, mR + Hu |
+| 2 | 3 | PB, RA, dG + Hu |
+| 3 | 3 | PB, mG, dG + Hu |
+| 4 | 3 | PB, mR, dG + Hu |
+| 5 | 3 | A, RA, dG + Hu |
+| 6 | 3 | A, mG, dG + Hu |
+| 7 | 3 | A, mR, dG + Hu |
+| 8 | 3 | A, dG, C + Hu |
+| 9 | 4 | PB, A, mG, dG + Hu |
+| 10 | 4 | PB, RA, mB, dG + Hu |
+| 11 | 4 | PB, RA, mG, dG + Hu |
+| 12 | 4 | PB, RA, mR, dG + Hu |
+| 13 | 4 | PB, RA, dG, C + Hu |
+| 14 | 4 | PB, mG, mR, dG + Hu |
+| 15 | 4 | PB, mG, dG, C + Hu |
+| 16 | 4 | PB, mR, dG, dR + Hu |
+| 17 | 4 | PB, mR, dG, C + Hu |
+| 18 | 4 | A, RA, mG, dG + Hu |
+| 19 | 4 | A, RA, mR, dG + Hu |
+| 20 | 4 | A, RA, dG, dR + Hu |
+| 21 | 4 | A, RA, dG, C + Hu |
+| 22 | 4 | A, mG, mR, dG + Hu |
+| 23 | 4 | A, mG, dG, C + Hu |
+| 24 | 4 | A, mR, dG, dR + Hu |
+| 25 | 4 | A, mR, dG, C + Hu |
+| 26 | 5 | PB, A, RA, mG, dG + Hu |
+| 27 | 5 | PB, A, RA, mR, dG + Hu |
+| 28 | 5 | PB, A, mG, mR, dG + Hu |
+| 29 | 5 | PB, A, mG, dG, C + Hu |
+| 30 | 5 | PB, RA, mB, mG, mR + Hu |
+| 31 | 5 | PB, RA, mB, mG, dG + Hu |
+| 32 | 5 | PB, RA, mB, mR, dG + Hu |
+| 33 | 5 | PB, RA, mB, dG, C + Hu |
+| 34 | 5 | PB, RA, mG, mR, dG + Hu |
+| 35 | 5 | PB, RA, mG, dG, C + Hu |
+| 36 | 5 | PB, RA, mR, dG, dR + Hu |
+| 37 | 5 | PB, RA, mR, dG, C + Hu |
+| 38 | 5 | PB, RA, dG, dR, C + Hu |
+| 39 | 5 | PB, mB, mG, mR, C + Hu |
+| 40 | 5 | PB, mB, mG, dG, C + Hu |
+| 41 | 5 | PB, mB, mR, dG, C + Hu |
+| 42 | 5 | PB, mG, mR, dG, C + Hu |
+| 43 | 5 | PB, mR, dG, dR, C + Hu |
+| 44 | 5 | A, RA, mB, mG, mR + Hu |
+| 45 | 5 | A, RA, mB, mR, dG + Hu |
+| 46 | 5 | A, RA, mB, mR, C + Hu |
+| 47 | 5 | A, RA, mB, dG, C + Hu |
+| 48 | 5 | A, RA, mG, mR, dG + Hu |
+| 49 | 5 | A, RA, mG, dG, C + Hu |
+| 50 | 5 | A, RA, mR, dG, dR + Hu |
+| 51 | 5 | A, RA, mR, dG, C + Hu |
+| 52 | 5 | A, RA, dG, dR, C + Hu |
+| 53 | 5 | A, mB, mG, mR, C + Hu |
+| 54 | 5 | A, mB, mR, dG, C + Hu |
+| 55 | 5 | A, mG, mR, dG, C + Hu |
+| 56 | 5 | A, mR, dG, dR, C + Hu |
+| 57 | 6 | PB, A, RA, mB, mG, mR + Hu |
+| 58 | 6 | PB, A, RA, mB, mG, dG + Hu |
+| 59 | 6 | PB, A, RA, mB, mR, dG + Hu |
+| 60 | 6 | PB, A, RA, mG, mR, dG + Hu |
+| 61 | 6 | PB, A, RA, mG, dG, C + Hu |
+| 62 | 6 | PB, A, RA, mR, dG, dR + Hu |
+| 63 | 6 | PB, A, RA, dG, dR, C + Hu |
+| 64 | 6 | PB, A, mG, mR, dG, C + Hu |
+| 65 | 6 | PB, A, mR, dG, dR, C + Hu |
+| 66 | 6 | PB, RA, mB, mG, mR, dG + Hu |
+| 67 | 6 | PB, RA, mB, mG, mR, C + Hu |
+| 68 | 6 | PB, RA, mB, mG, dG, C + Hu |
+| 69 | 6 | PB, RA, mB, mR, dG, C + Hu |
+| 70 | 6 | PB, RA, mG, mR, dG, C + Hu |
+| 71 | 6 | PB, RA, mR, dG, dR, C + Hu |
+| 72 | 6 | PB, mB, mG, mR, dG, C + Hu |
+| 73 | 6 | A, RA, mB, mG, mR, C + Hu |
+| 74 | 6 | A, RA, mB, mG, dG, C + Hu |
+| 75 | 6 | A, RA, mB, mR, dG, C + Hu |
+| 76 | 6 | A, RA, mG, mR, dG, C + Hu |
+| 77 | 6 | A, RA, mR, dG, dR, C + Hu |
+| 78 | 7 | PB, A, RA, mB, mG, mR, dG + Hu |
+| 79 | 7 | PB, A, RA, mB, mG, mR, C + Hu |
+| 80 | 7 | PB, A, RA, mB, mG, dG, C + Hu |
+| 81 | 7 | PB, A, RA, mG, mR, dG, C + Hu |
+| 82 | 7 | PB, A, RA, mR, dG, dR, C + Hu |
+| 83 | 7 | PB, RA, mB, mG, mR, dG, C + Hu |
+| 84 | 7 | A, RA, mB, mG, mR, dG, C + Hu |
+| 85 | 8 | PB, A, RA, mB, mG, mR, dG, C + Hu |
+
 ## 6. Validação aninhada
 
 | Procedimento de escolha | Máximo na busca | Aninhada |
