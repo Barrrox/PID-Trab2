@@ -1,8 +1,8 @@
 // K-Nearest Neighbors sobre o CSV de folhas, avaliado por leave-one-out.
 //
 // Compilar: g++ -std=c++17 -O2 -o knn src/knn.cpp
-// Uso:      ./knn [k] [csv] [atributo...]
-// Exemplo:  ./knn 5 analise_folhas_descritores.csv pixels_borda area
+// Uso:      ./knn [csv] [atributo...]
+// Exemplo:  ./knn analise_folhas_descritores.csv pixels_borda area
 
 #include <algorithm>
 #include <cmath>
@@ -15,6 +15,10 @@
 #include <vector>
 
 using namespace std;
+
+// Parâmetros fixos (parametrosKNN.md): StandardScaler + KNeighborsClassifier
+// com n_neighbors=4, weights='distance', metric='minkowski', p=2
+constexpr size_t K = 4;
 
 struct Amostra {
     vector<double> atributos;
@@ -76,35 +80,36 @@ void normalizar(vector<Amostra>& treino, Amostra& teste) {
     }
 }
 
-// Voto majoritário entre os k vizinhos mais próximos (distância euclidiana)
-int prever(const vector<Amostra>& treino, const Amostra& teste, size_t k) {
-    vector<pair<double, int>> vizinhos; // (distancia ao quadrado, classe)
+// Voto dos K vizinhos mais próximos, ponderado por 1/distância euclidiana
+int prever(const vector<Amostra>& treino, const Amostra& teste) {
+    vector<pair<double, int>> vizinhos; // (distancia, classe)
     for (const Amostra& a : treino) {
         double soma = 0.0;
         for (size_t d = 0; d < a.atributos.size(); d++) {
             soma += pow(a.atributos[d] - teste.atributos[d], 2);
         }
-        vizinhos.push_back({soma, a.classe});
+        vizinhos.push_back({sqrt(soma), a.classe});
     }
     sort(vizinhos.begin(), vizinhos.end());
 
-    map<int, int> votos;
-    for (size_t i = 0; i < min(k, vizinhos.size()); i++) votos[vizinhos[i].second]++;
-
-    // Empate: vence a classe do vizinho mais próximo entre as empatadas
-    int melhor = vizinhos[0].second;
-    for (size_t i = 0; i < min(k, vizinhos.size()); i++) {
-        if (votos[vizinhos[i].second] > votos[melhor]) melhor = vizinhos[i].second;
+    // Havendo distância zero, apenas as correspondências exatas votam
+    const bool ha_exata = vizinhos[0].first == 0.0;
+    map<int, double> votos;
+    for (size_t i = 0; i < min(K, vizinhos.size()); i++) {
+        const auto [dist, classe] = vizinhos[i];
+        votos[classe] += ha_exata ? (dist == 0.0) : 1.0 / dist;
     }
-    return melhor;
+
+    // Empate: vence o menor id de classe (como no scikit-learn)
+    return max_element(votos.begin(), votos.end(), [](const auto& a, const auto& b) {
+               return a.second < b.second;
+           })->first;
 }
 
 int main(int argc, char** argv) {
     try {
-        const int k = argc > 1 ? stoi(argv[1]) : 5;
-        if (k < 1) throw runtime_error("k deve ser >= 1");
-        const string arquivo = argc > 2 ? argv[2] : "analise_folhas.csv";
-        vector<string> atributos(argv + min(argc, 3), argv + argc);
+        const string arquivo = argc > 1 ? argv[1] : "analise_folhas.csv";
+        vector<string> atributos(argv + min(argc, 2), argv + argc);
         if (atributos.empty()) atributos = {"pixels_borda"};
 
         const vector<Amostra> amostras = carregar_csv(arquivo, atributos);
@@ -119,7 +124,7 @@ int main(int argc, char** argv) {
             Amostra teste = amostras[i];
             normalizar(treino, teste);
 
-            const int prevista = prever(treino, teste, k);
+            const int prevista = prever(treino, teste);
             confusao[teste.classe][prevista]++;
             if (prevista == teste.classe) acertos++;
         }
