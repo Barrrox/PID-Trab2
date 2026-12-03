@@ -1,6 +1,6 @@
-// Calcula descritores de cada folha já catalogada e grava um novo CSV:
-// área, razão de aspecto, média e desvio padrão da cor (B, G, R) e textura
-// (contraste, homogeneidade e energia da GLCM) circularidade da borda e os 7 momentos de Hu.
+// Calcula os descritores de cada folha já catalogada e grava um novo CSV:
+// média do canal vermelho e os 7 momentos de Hu. O descritor pixels_borda já
+// vem do CSV de entrada.
 //
 // Lê analise_folhas.csv (rótulos de catalogar.cpp), refaz o mesmo pipeline e
 // grava analise_folhas_descritores.csv. O CSV original não é alterado.
@@ -8,7 +8,6 @@
 
 #include <algorithm>
 #include <cmath>
-#include <cstdlib>
 #include <fstream>
 #include <iostream>
 #include <map>
@@ -31,20 +30,12 @@ const int TAM_EE_extracao_borda = 3;
 const float KB = 0.43f;
 const float KG = 0.68f;
 const float KR = 0.68f;
-const int NIVEIS_GLCM = 16;
 
 const string CSV_ENTRADA = "analise_folhas.csv";
 const string CSV_SAIDA = "analise_folhas_descritores.csv";
 
 struct Descritores {
-    size_t area;            // pixels dentro da fronteira, incluindo ela
-    double razao_aspecto;   // eixo maior / eixo menor (>= 1)
-    double media[3];        // B, G, R
-    double desvio[3];       // B, G, R (populacional)
-    double contraste;       // textura (GLCM)
-    double homogeneidade;
-    double energia;
-    double circularidade;   // 4*pi*area / perimetro^2
+    double media_r;         // média do canal vermelho na folha
     double hu[7];           // momentos de Hu da região, em escala log
 };
 
@@ -89,106 +80,6 @@ vector<ponto> preencherRegiao(const vector<ponto>& contorno) {
         }
     }
     return regiao;
-}
-
-// Comprimento / largura medidos nos eixos principais da região (momentos de
-// 2ª ordem), para o valor não depender da rotação da folha
-double razaoAspecto(const vector<ponto>& regiao) {
-    double cy = 0.0, cx = 0.0;
-    for (const ponto& p : regiao) {
-        cy += p.y;
-        cx += p.x;
-    }
-    cy /= regiao.size();
-    cx /= regiao.size();
-
-    double mxx = 0.0, myy = 0.0, mxy = 0.0;
-    for (const ponto& p : regiao) {
-        mxx += (p.x - cx) * (p.x - cx);
-        myy += (p.y - cy) * (p.y - cy);
-        mxy += (p.x - cx) * (p.y - cy);
-    }
-
-    const double angulo = 0.5 * atan2(2.0 * mxy, mxx - myy);
-    const double c = cos(angulo);
-    const double s = sin(angulo);
-
-    // O centroide é a origem, então 0 está sempre dentro dos intervalos
-    double u_min = 0.0, u_max = 0.0, v_min = 0.0, v_max = 0.0;
-    for (const ponto& p : regiao) {
-        const double u = (p.x - cx) * c + (p.y - cy) * s;
-        const double v = -(p.x - cx) * s + (p.y - cy) * c;
-        u_min = min(u_min, u);
-        u_max = max(u_max, u);
-        v_min = min(v_min, v);
-        v_max = max(v_max, v);
-    }
-
-    const double lado_u = u_max - u_min + 1.0; // +1: largura do próprio pixel
-    const double lado_v = v_max - v_min + 1.0;
-    return max(lado_u, lado_v) / min(lado_u, lado_v);
-}
-
-// Matriz de coocorrência de tons de cinza, com vizinhos a 0°, 45°, 90° e 135°.
-// Só contam os pares com os dois pixels dentro da folha. Cada descritor é a
-// média das quatro direções.
-void calcularTextura(const vector<vector<vector<int>>>& imagem, const vector<ponto>& regiao,
-                     Descritores& d) {
-    int y_min = regiao[0].y, y_max = regiao[0].y;
-    int x_min = regiao[0].x, x_max = regiao[0].x;
-    for (const ponto& p : regiao) {
-        y_min = min(y_min, p.y);
-        y_max = max(y_max, p.y);
-        x_min = min(x_min, p.x);
-        x_max = max(x_max, p.x);
-    }
-
-    // Tom quantizado de cada pixel da folha; -1 = fora. Margem de 1 pixel
-    vector<vector<int>> tom(y_max - y_min + 3, vector<int>(x_max - x_min + 3, -1));
-    for (const ponto& p : regiao) {
-        const vector<int>& bgr = imagem[p.y][p.x];
-        const int cinza = (114 * bgr[0] + 587 * bgr[1] + 299 * bgr[2]) / 1000;
-        tom[p.y - y_min + 1][p.x - x_min + 1] = cinza * NIVEIS_GLCM / 256;
-    }
-
-    const int dy[4] = {0, -1, -1, -1};
-    const int dx[4] = {1, 1, 0, -1};
-    for (int direcao = 0; direcao < 4; direcao++) {
-        vector<vector<double>> glcm(NIVEIS_GLCM, vector<double>(NIVEIS_GLCM, 0.0));
-        double pares = 0.0;
-        for (const ponto& p : regiao) {
-            const int y = p.y - y_min + 1;
-            const int x = p.x - x_min + 1;
-            const int i = tom[y][x];
-            const int j = tom[y + dy[direcao]][x + dx[direcao]];
-            if (j < 0) continue;
-            glcm[i][j]++; // matriz simétrica: conta o par nos dois sentidos
-            glcm[j][i]++;
-            pares += 2.0;
-        }
-        if (pares == 0.0) continue;
-
-        for (int i = 0; i < NIVEIS_GLCM; i++) {
-            for (int j = 0; j < NIVEIS_GLCM; j++) {
-                const double prob = glcm[i][j] / pares;
-                d.contraste += prob * (i - j) * (i - j) / 4.0;
-                d.homogeneidade += prob / (1 + abs(i - j)) / 4.0;
-                d.energia += prob * prob / 4.0;
-            }
-        }
-    }
-}
-
-// Comprimento do contorno fechado: os pontos estão na ordem do seguidor de
-// fronteiras, então basta somar a distância entre vizinhos (1 ou raiz de 2)
-double perimetro(const vector<ponto>& contorno) {
-    double total = 0.0;
-    for (size_t i = 0; i < contorno.size(); i++) {
-        const ponto& a = contorno[i];
-        const ponto& b = contorno[(i + 1) % contorno.size()];
-        total += hypot(a.y - b.y, a.x - b.x);
-    }
-    return total;
 }
 
 // Momentos invariantes de Hu (Gonzalez & Woods) da região preenchida,
@@ -239,23 +130,9 @@ Descritores calcularDescritores(const vector<vector<vector<int>>>& imagem,
     const vector<ponto> regiao = preencherRegiao(contorno);
 
     Descritores d{};
-    d.area = regiao.size();
-    d.razao_aspecto = razaoAspecto(regiao);
-
-    for (int canal = 0; canal < 3; canal++) {
-        double soma = 0.0, soma_quadrados = 0.0;
-        for (const ponto& p : regiao) {
-            const double valor = imagem[p.y][p.x][canal];
-            soma += valor;
-            soma_quadrados += valor * valor;
-        }
-        d.media[canal] = soma / regiao.size();
-        const double variancia = soma_quadrados / regiao.size() - d.media[canal] * d.media[canal];
-        d.desvio[canal] = sqrt(max(0.0, variancia));
-    }
-    calcularTextura(imagem, regiao, d);
-    const double p = perimetro(contorno);
-    d.circularidade = 4.0 * acos(-1.0) * d.area / (p * p);
+    double soma = 0.0;
+    for (const ponto& p : regiao) soma += imagem[p.y][p.x][2]; // ordem B, G, R
+    d.media_r = soma / regiao.size();
     momentosHu(regiao, d.hu);
     return d;
 }
@@ -283,9 +160,7 @@ int main() {
     }
 
     ostringstream saida;
-    saida << cabecalho
-          << ",area,razao_aspecto,media_b,media_g,media_r,desvio_b,desvio_g,desvio_r"
-          << ",contraste,homogeneidade,energia,circularidade,hu1,hu2,hu3,hu4,hu5,hu6,hu7\n";
+    saida << cabecalho << ",media_r,hu1,hu2,hu3,hu4,hu5,hu6,hu7\n";
 
     size_t total = 0;
     for (const auto& [nome, linhas] : linhas_por_imagem) {
@@ -324,10 +199,7 @@ int main() {
             }
 
             const Descritores d = calcularDescritores(imagem, contornos[i]);
-            saida << registro << ',' << d.area << ',' << d.razao_aspecto;
-            for (double m : d.media) saida << ',' << m;
-            for (double s : d.desvio) saida << ',' << s;
-            saida << ',' << d.contraste << ',' << d.homogeneidade << ',' << d.energia << ',' << d.circularidade;
+            saida << registro << ',' << d.media_r;
             for (double h : d.hu) saida << ',' << h;
             saida << '\n';
             total++;

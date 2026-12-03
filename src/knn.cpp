@@ -4,7 +4,8 @@
 // Uso:      ./knn [--imagem] [csv] [atributo...]
 // --imagem deixa uma foto inteira de fora (padrão: uma folha).
 // A matriz de confusão é salva em matriz_confusao_knn.csv
-// Exemplo:  ./knn analise_folhas_descritores.csv pixels_borda area
+// Sem argumentos usa analise_folhas_descritores.csv e o menor conjunto de
+// descritores que acertou todas as folhas: pixels_borda, media_r e hu1 a hu7
 
 #include <algorithm>
 #include <cmath>
@@ -121,9 +122,12 @@ int main(int argc, char** argv) {
             argv++;
             argc--;
         }
-        const string arquivo = argc > 1 ? argv[1] : "analise_folhas.csv";
+        const string arquivo = argc > 1 ? argv[1] : "analise_folhas_descritores.csv";
         vector<string> atributos(argv + min(argc, 2), argv + argc);
-        if (atributos.empty()) atributos = {"pixels_borda"};
+        if (atributos.empty()) {
+            atributos = {"pixels_borda", "media_r", "hu1", "hu2", "hu3",
+                         "hu4",          "hu5",     "hu6", "hu7"};
+        }
 
         map<int, string> nomes; // id -> nome da espécie
         const vector<Amostra> amostras = carregar_csv(arquivo, atributos, nomes);
