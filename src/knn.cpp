@@ -1,7 +1,9 @@
 // K-Nearest Neighbors sobre o CSV de folhas, avaliado por leave-one-out.
 //
 // Compilar: g++ -std=c++17 -O2 -o knn src/knn.cpp
-// Uso:      ./knn [csv] [atributo...]
+// Uso:      ./knn [--imagem] [csv] [atributo...]
+// --imagem deixa uma foto inteira de fora (padrão: uma folha).
+// A matriz de confusão é salva em matriz_confusao_knn.csv
 // Exemplo:  ./knn analise_folhas_descritores.csv pixels_borda area
 
 #include <algorithm>
@@ -23,6 +25,7 @@ constexpr size_t K = 4;
 struct Amostra {
     vector<double> atributos;
     int classe;
+    string imagem;
 };
 
 vector<string> separar(const string& linha) {
@@ -50,6 +53,7 @@ vector<Amostra> carregar_csv(const string& arquivo, const vector<string>& atribu
     };
 
     const auto col_id = coluna("id_especie");
+    const auto col_imagem = coluna("imagem");
     vector<Amostra> amostras;
     while (getline(in, linha)) {
         const vector<string> campos = separar(linha);
@@ -58,6 +62,7 @@ vector<Amostra> carregar_csv(const string& arquivo, const vector<string>& atribu
         Amostra a;
         a.classe = stoi(campos[col_id]);
         if (a.classe == 0) continue;
+        a.imagem = campos[col_imagem];
         for (const string& nome : atributos) a.atributos.push_back(stod(campos[coluna(nome)]));
         amostras.push_back(a);
     }
@@ -108,6 +113,11 @@ int prever(const vector<Amostra>& treino, const Amostra& teste) {
 
 int main(int argc, char** argv) {
     try {
+        const bool por_imagem = argc > 1 && string(argv[1]) == "--imagem";
+        if (por_imagem) {
+            argv++;
+            argc--;
+        }
         const string arquivo = argc > 1 ? argv[1] : "analise_folhas.csv";
         vector<string> atributos(argv + min(argc, 2), argv + argc);
         if (atributos.empty()) atributos = {"pixels_borda"};
@@ -115,12 +125,16 @@ int main(int argc, char** argv) {
         const vector<Amostra> amostras = carregar_csv(arquivo, atributos);
         if (amostras.size() < 2) throw runtime_error("sao necessarias ao menos 2 amostras");
 
-        // Leave-one-out: cada amostra é classificada usando todas as outras
+        // Cada folha é classificada sem ela mesma (ou sem toda a sua imagem) no treino
         map<int, map<int, int>> confusao; // [real][prevista]
         int acertos = 0;
         for (size_t i = 0; i < amostras.size(); i++) {
-            vector<Amostra> treino = amostras;
-            treino.erase(treino.begin() + i);
+            vector<Amostra> treino;
+            for (size_t j = 0; j < amostras.size(); j++) {
+                const bool fora = por_imagem ? amostras[j].imagem == amostras[i].imagem : j == i;
+                if (!fora) treino.push_back(amostras[j]);
+            }
+            if (treino.empty()) throw runtime_error("treino vazio");
             Amostra teste = amostras[i];
             normalizar(treino, teste);
 
@@ -138,6 +152,17 @@ int main(int argc, char** argv) {
             for (const auto& [prevista, ignorado] : confusao) cout << setw(5) << linha[prevista];
             cout << "\n";
         }
+
+        ofstream out("matriz_confusao_knn.csv");
+        out << "real/prevista";
+        for (const auto& [classe, linha] : confusao) out << ',' << classe;
+        out << '\n';
+        for (auto& [real, linha] : confusao) {
+            out << real;
+            for (const auto& [prevista, ignorado] : confusao) out << ',' << linha[prevista];
+            out << '\n';
+        }
+        if (!out) throw runtime_error("nao foi possivel salvar a matriz");
     } catch (const exception& e) {
         cerr << "Erro: " << e.what() << "\n";
         return 1;
