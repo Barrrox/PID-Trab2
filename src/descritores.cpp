@@ -1,6 +1,6 @@
 // Calcula descritores de cada folha já catalogada e grava um novo CSV:
 // área, razão de aspecto, média e desvio padrão da cor (B, G, R) e textura
-// (contraste, homogeneidade e energia da GLCM).
+// (contraste, homogeneidade e energia da GLCM) circularidade da borda e os 7 momentos de Hu.
 //
 // Lê analise_folhas.csv (rótulos de catalogar.cpp), refaz o mesmo pipeline e
 // grava analise_folhas_descritores.csv. O CSV original não é alterado.
@@ -44,6 +44,8 @@ struct Descritores {
     double contraste;       // textura (GLCM)
     double homogeneidade;
     double energia;
+    double circularidade;   // 4*pi*area / perimetro^2
+    double hu[7];           // momentos de Hu da região, em escala log
 };
 
 // Preenche a região delimitada pelo contorno: inunda o lado de fora a partir
@@ -177,6 +179,60 @@ void calcularTextura(const vector<vector<vector<int>>>& imagem, const vector<pon
     }
 }
 
+// Comprimento do contorno fechado: os pontos estão na ordem do seguidor de
+// fronteiras, então basta somar a distância entre vizinhos (1 ou raiz de 2)
+double perimetro(const vector<ponto>& contorno) {
+    double total = 0.0;
+    for (size_t i = 0; i < contorno.size(); i++) {
+        const ponto& a = contorno[i];
+        const ponto& b = contorno[(i + 1) % contorno.size()];
+        total += hypot(a.y - b.y, a.x - b.x);
+    }
+    return total;
+}
+
+// Momentos invariantes de Hu (Gonzalez & Woods) da região preenchida,
+// gravados como -sinal(h) * log10(|h|) por variarem em ordens de grandeza
+void momentosHu(const vector<ponto>& regiao, double hu[7]) {
+    double cy = 0.0, cx = 0.0;
+    for (const ponto& p : regiao) {
+        cy += p.y;
+        cx += p.x;
+    }
+    cy /= regiao.size();
+    cx /= regiao.size();
+
+    double m[4][4] = {}; // momentos centrais mu[p][q]
+    for (const ponto& ponto_atual : regiao) {
+        const double x = ponto_atual.x - cx;
+        const double y = ponto_atual.y - cy;
+        double xp = 1.0;
+        for (int p = 0; p <= 3; p++, xp *= x) {
+            double yq = 1.0;
+            for (int q = 0; p + q <= 3; q++, yq *= y) m[p][q] += xp * yq;
+        }
+    }
+    // Normalização pela área: invariância à escala
+    auto n = [&](int p, int q) { return m[p][q] / pow(m[0][0], 1.0 + (p + q) / 2.0); };
+    const double n20 = n(2, 0), n02 = n(0, 2), n11 = n(1, 1);
+    const double n30 = n(3, 0), n03 = n(0, 3), n21 = n(2, 1), n12 = n(1, 2);
+
+    const double a = n30 + n12, b = n21 + n03;
+    const double c = n30 - 3 * n12, d = 3 * n21 - n03;
+
+    hu[0] = n20 + n02;
+    hu[1] = (n20 - n02) * (n20 - n02) + 4 * n11 * n11;
+    hu[2] = c * c + d * d;
+    hu[3] = a * a + b * b;
+    hu[4] = c * a * (a * a - 3 * b * b) + d * b * (3 * a * a - b * b);
+    hu[5] = (n20 - n02) * (a * a - b * b) + 4 * n11 * a * b;
+    hu[6] = d * a * (a * a - 3 * b * b) - c * b * (3 * a * a - b * b);
+
+    for (int i = 0; i < 7; i++) {
+        if (hu[i] != 0.0) hu[i] = -copysign(1.0, hu[i]) * log10(fabs(hu[i]));
+    }
+}
+
 // A cor é lida da imagem original (sem suavização)
 Descritores calcularDescritores(const vector<vector<vector<int>>>& imagem,
                                 const vector<ponto>& contorno) {
@@ -198,6 +254,9 @@ Descritores calcularDescritores(const vector<vector<vector<int>>>& imagem,
         d.desvio[canal] = sqrt(max(0.0, variancia));
     }
     calcularTextura(imagem, regiao, d);
+    const double p = perimetro(contorno);
+    d.circularidade = 4.0 * acos(-1.0) * d.area / (p * p);
+    momentosHu(regiao, d.hu);
     return d;
 }
 
@@ -226,7 +285,7 @@ int main() {
     ostringstream saida;
     saida << cabecalho
           << ",area,razao_aspecto,media_b,media_g,media_r,desvio_b,desvio_g,desvio_r"
-          << ",contraste,homogeneidade,energia\n";
+          << ",contraste,homogeneidade,energia,circularidade,hu1,hu2,hu3,hu4,hu5,hu6,hu7\n";
 
     size_t total = 0;
     for (const auto& [nome, linhas] : linhas_por_imagem) {
@@ -268,7 +327,8 @@ int main() {
             saida << registro << ',' << d.area << ',' << d.razao_aspecto;
             for (double m : d.media) saida << ',' << m;
             for (double s : d.desvio) saida << ',' << s;
-            saida << ',' << d.contraste << ',' << d.homogeneidade << ',' << d.energia;
+            saida << ',' << d.contraste << ',' << d.homogeneidade << ',' << d.energia << ',' << d.circularidade;
+            for (double h : d.hu) saida << ',' << h;
             saida << '\n';
             total++;
         }

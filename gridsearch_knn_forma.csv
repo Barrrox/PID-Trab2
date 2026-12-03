@@ -1,0 +1,2048 @@
+descritores,acertos,acuracia_imagem
+pixels_borda media_r hu(1-7),247,100.0
+pixels_borda razao_aspecto desvio_g hu(1-7),247,100.0
+pixels_borda media_g desvio_g hu(1-7),247,100.0
+pixels_borda media_r desvio_g hu(1-7),247,100.0
+area razao_aspecto desvio_g hu(1-7),247,100.0
+area media_g desvio_g hu(1-7),247,100.0
+area media_r desvio_g hu(1-7),247,100.0
+area desvio_g circularidade hu(1-7),247,100.0
+pixels_borda area media_g desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto media_g desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto media_r desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto desvio_g circularidade hu(1-7),247,100.0
+pixels_borda media_g media_r desvio_g hu(1-7),247,100.0
+pixels_borda media_g desvio_g circularidade hu(1-7),247,100.0
+pixels_borda media_r desvio_g desvio_r hu(1-7),247,100.0
+pixels_borda media_r desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_g desvio_g hu(1-7),247,100.0
+area razao_aspecto media_r desvio_g hu(1-7),247,100.0
+area razao_aspecto desvio_g desvio_r hu(1-7),247,100.0
+area razao_aspecto desvio_g circularidade hu(1-7),247,100.0
+area media_g media_r desvio_g hu(1-7),247,100.0
+area media_g desvio_g circularidade hu(1-7),247,100.0
+area media_r desvio_g desvio_r hu(1-7),247,100.0
+area media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_g desvio_g hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_r desvio_g hu(1-7),247,100.0
+pixels_borda area media_g media_r desvio_g hu(1-7),247,100.0
+pixels_borda area media_g desvio_g circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_g media_r hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_g desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_r desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b desvio_g circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_g media_r desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto media_g desvio_g circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_r desvio_g desvio_r hu(1-7),247,100.0
+pixels_borda razao_aspecto media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto desvio_g desvio_r circularidade hu(1-7),247,100.0
+pixels_borda media_b media_g media_r circularidade hu(1-7),247,100.0
+pixels_borda media_b media_g desvio_g circularidade hu(1-7),247,100.0
+pixels_borda media_b media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda media_g media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda media_r desvio_g desvio_r circularidade hu(1-7),247,100.0
+area razao_aspecto media_b media_g media_r hu(1-7),247,100.0
+area razao_aspecto media_b media_r desvio_g hu(1-7),247,100.0
+area razao_aspecto media_b media_r circularidade hu(1-7),247,100.0
+area razao_aspecto media_b desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_g media_r desvio_g hu(1-7),247,100.0
+area razao_aspecto media_g desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_r desvio_g desvio_r hu(1-7),247,100.0
+area razao_aspecto media_r desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto desvio_g desvio_r circularidade hu(1-7),247,100.0
+area media_b media_g media_r circularidade hu(1-7),247,100.0
+area media_b media_r desvio_g circularidade hu(1-7),247,100.0
+area media_g media_r desvio_g circularidade hu(1-7),247,100.0
+area media_r desvio_g desvio_r circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_b media_g media_r hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_b media_g desvio_g hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_b media_r desvio_g hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_g media_r desvio_g hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_g desvio_g circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_r desvio_g desvio_r hu(1-7),247,100.0
+pixels_borda area razao_aspecto desvio_g desvio_r circularidade hu(1-7),247,100.0
+pixels_borda area media_g media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda area media_r desvio_g desvio_r circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_g media_r desvio_g hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_g media_r circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_g desvio_g circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_g media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_r desvio_g desvio_r circularidade hu(1-7),247,100.0
+pixels_borda media_b media_g media_r desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_b media_g media_r circularidade hu(1-7),247,100.0
+area razao_aspecto media_b media_g desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_b media_r desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_g media_r desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_r desvio_g desvio_r circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_b media_g media_r circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_b media_g desvio_g circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_g media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_r desvio_g desvio_r circularidade hu(1-7),247,100.0
+pixels_borda razao_aspecto media_b media_g media_r desvio_g circularidade hu(1-7),247,100.0
+area razao_aspecto media_b media_g media_r desvio_g circularidade hu(1-7),247,100.0
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g circularidade hu(1-7),247,100.0
+desvio_g hu(1-7),246,99.6
+area desvio_g hu(1-7),246,99.6
+razao_aspecto desvio_g hu(1-7),246,99.6
+media_r desvio_g hu(1-7),246,99.6
+desvio_g desvio_r hu(1-7),246,99.6
+desvio_g circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_r hu(1-7),246,99.6
+pixels_borda media_r circularidade hu(1-7),246,99.6
+pixels_borda desvio_b desvio_g hu(1-7),246,99.6
+pixels_borda desvio_g desvio_r hu(1-7),246,99.6
+area desvio_b desvio_g hu(1-7),246,99.6
+area desvio_g desvio_r hu(1-7),246,99.6
+razao_aspecto media_r desvio_g hu(1-7),246,99.6
+razao_aspecto desvio_g desvio_r hu(1-7),246,99.6
+razao_aspecto desvio_g circularidade hu(1-7),246,99.6
+media_g media_r desvio_g hu(1-7),246,99.6
+media_r desvio_g circularidade hu(1-7),246,99.6
+desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto desvio_b desvio_g hu(1-7),246,99.6
+pixels_borda razao_aspecto desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda media_b media_g desvio_g hu(1-7),246,99.6
+pixels_borda media_b media_r circularidade hu(1-7),246,99.6
+pixels_borda media_b desvio_g circularidade hu(1-7),246,99.6
+pixels_borda media_g desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda desvio_b desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda desvio_b desvio_g circularidade hu(1-7),246,99.6
+pixels_borda desvio_b desvio_r circularidade hu(1-7),246,99.6
+pixels_borda desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_b media_r hu(1-7),246,99.6
+area razao_aspecto media_b desvio_g hu(1-7),246,99.6
+area razao_aspecto media_r circularidade hu(1-7),246,99.6
+area razao_aspecto desvio_b desvio_g hu(1-7),246,99.6
+area media_b media_g desvio_g hu(1-7),246,99.6
+area media_b media_r circularidade hu(1-7),246,99.6
+area media_b desvio_g circularidade hu(1-7),246,99.6
+area media_g desvio_g desvio_r hu(1-7),246,99.6
+area media_r desvio_b desvio_r hu(1-7),246,99.6
+area desvio_b desvio_g desvio_r hu(1-7),246,99.6
+area desvio_b desvio_g circularidade hu(1-7),246,99.6
+area desvio_b desvio_r circularidade hu(1-7),246,99.6
+area desvio_g desvio_r circularidade hu(1-7),246,99.6
+razao_aspecto media_g media_r desvio_g hu(1-7),246,99.6
+razao_aspecto media_r desvio_g desvio_r hu(1-7),246,99.6
+razao_aspecto media_r desvio_g circularidade hu(1-7),246,99.6
+razao_aspecto desvio_b desvio_g circularidade hu(1-7),246,99.6
+razao_aspecto desvio_g desvio_r circularidade hu(1-7),246,99.6
+media_g media_r desvio_g circularidade hu(1-7),246,99.6
+media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b desvio_g hu(1-7),246,99.6
+pixels_borda area razao_aspecto desvio_b desvio_g hu(1-7),246,99.6
+pixels_borda area razao_aspecto desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_g desvio_g hu(1-7),246,99.6
+pixels_borda area media_r desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area desvio_b desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_r desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_g desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_r desvio_b desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto desvio_b desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto desvio_b desvio_g circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto desvio_b desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_b media_g desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda media_b media_r desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_r desvio_b desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_b media_g desvio_g hu(1-7),246,99.6
+area razao_aspecto media_b media_r desvio_r hu(1-7),246,99.6
+area razao_aspecto media_g desvio_g desvio_r hu(1-7),246,99.6
+area razao_aspecto media_r desvio_b desvio_r hu(1-7),246,99.6
+area razao_aspecto desvio_b desvio_g desvio_r hu(1-7),246,99.6
+area razao_aspecto desvio_b desvio_g circularidade hu(1-7),246,99.6
+area razao_aspecto desvio_b desvio_r circularidade hu(1-7),246,99.6
+area media_b media_g desvio_g circularidade hu(1-7),246,99.6
+area media_b media_r desvio_r circularidade hu(1-7),246,99.6
+area media_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+area media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+area media_r desvio_b desvio_g desvio_r hu(1-7),246,99.6
+area media_r desvio_b desvio_r circularidade hu(1-7),246,99.6
+area desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+razao_aspecto media_b desvio_b desvio_g circularidade hu(1-7),246,99.6
+razao_aspecto media_g media_r desvio_g circularidade hu(1-7),246,99.6
+razao_aspecto media_r desvio_b desvio_r circularidade hu(1-7),246,99.6
+razao_aspecto media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_r desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b desvio_b desvio_g hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_g desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_r desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto desvio_b desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto desvio_b desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto desvio_b desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_g media_r circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_g desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area media_b media_g desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_r desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_g desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_r desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_r desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_g media_r desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_r desvio_b desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_r desvio_b desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_b media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_b media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_r desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_b media_g media_r desvio_g hu(1-7),246,99.6
+area razao_aspecto media_b media_g desvio_g desvio_r hu(1-7),246,99.6
+area razao_aspecto media_b media_r desvio_g desvio_r hu(1-7),246,99.6
+area razao_aspecto media_b media_r desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_g media_r desvio_g desvio_r hu(1-7),246,99.6
+area razao_aspecto media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_r desvio_b desvio_g desvio_r hu(1-7),246,99.6
+area razao_aspecto media_r desvio_b desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+area media_b media_g media_r desvio_g circularidade hu(1-7),246,99.6
+area media_b media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+area media_b media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+area media_r desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+razao_aspecto media_r desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_g desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_r desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_r desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_r desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b desvio_b desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_g media_r desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_g media_r desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area media_b desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_g media_r desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_r desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_b media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_b media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_r desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g desvio_r hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_g desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_r desvio_b desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+area razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),246,99.6
+pixels_borda desvio_g hu(1-7),245,99.19
+media_g desvio_g hu(1-7),245,99.19
+desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda media_b media_r hu(1-7),245,99.19
+pixels_borda media_b desvio_g hu(1-7),245,99.19
+pixels_borda media_r desvio_b hu(1-7),245,99.19
+pixels_borda desvio_g circularidade hu(1-7),245,99.19
+area razao_aspecto media_r hu(1-7),245,99.19
+area media_b desvio_g hu(1-7),245,99.19
+area media_r circularidade hu(1-7),245,99.19
+razao_aspecto media_g desvio_g hu(1-7),245,99.19
+razao_aspecto desvio_b desvio_g hu(1-7),245,99.19
+media_b desvio_g circularidade hu(1-7),245,99.19
+media_g desvio_g circularidade hu(1-7),245,99.19
+media_r desvio_g desvio_r hu(1-7),245,99.19
+desvio_b desvio_g desvio_r hu(1-7),245,99.19
+desvio_b desvio_g circularidade hu(1-7),245,99.19
+desvio_b desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto desvio_g hu(1-7),245,99.19
+pixels_borda area media_b media_g hu(1-7),245,99.19
+pixels_borda area media_r desvio_g hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_r hu(1-7),245,99.19
+pixels_borda razao_aspecto media_r desvio_b hu(1-7),245,99.19
+pixels_borda razao_aspecto media_r desvio_r hu(1-7),245,99.19
+pixels_borda media_b media_g media_r hu(1-7),245,99.19
+pixels_borda media_b media_g circularidade hu(1-7),245,99.19
+pixels_borda media_b media_r desvio_g hu(1-7),245,99.19
+pixels_borda media_b desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda media_r desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda media_r desvio_b desvio_r hu(1-7),245,99.19
+pixels_borda media_r desvio_b circularidade hu(1-7),245,99.19
+area media_b media_g media_r hu(1-7),245,99.19
+area media_b media_r desvio_g hu(1-7),245,99.19
+area media_b desvio_b desvio_g hu(1-7),245,99.19
+area media_b desvio_g desvio_r hu(1-7),245,99.19
+area media_r desvio_b desvio_g hu(1-7),245,99.19
+razao_aspecto media_b desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_g desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_r desvio_b desvio_r hu(1-7),245,99.19
+razao_aspecto desvio_b desvio_g desvio_r hu(1-7),245,99.19
+razao_aspecto desvio_b desvio_r circularidade hu(1-7),245,99.19
+media_b media_g desvio_g circularidade hu(1-7),245,99.19
+media_b desvio_b desvio_g circularidade hu(1-7),245,99.19
+media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_b hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_g desvio_r hu(1-7),245,99.19
+pixels_borda area media_b media_g circularidade hu(1-7),245,99.19
+pixels_borda area media_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area media_g desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda area media_g desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area media_r desvio_b desvio_r hu(1-7),245,99.19
+pixels_borda area media_r desvio_b circularidade hu(1-7),245,99.19
+pixels_borda area media_r desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g desvio_r hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda razao_aspecto media_r desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda razao_aspecto media_r desvio_b circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_r desvio_r circularidade hu(1-7),245,99.19
+pixels_borda media_b media_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda media_b desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda media_g media_r desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_r desvio_b hu(1-7),245,99.19
+area razao_aspecto media_b desvio_b desvio_g hu(1-7),245,99.19
+area razao_aspecto media_b desvio_g desvio_r hu(1-7),245,99.19
+area razao_aspecto media_g desvio_b desvio_g hu(1-7),245,99.19
+area razao_aspecto media_r desvio_b desvio_g hu(1-7),245,99.19
+area media_b media_g desvio_g desvio_r hu(1-7),245,99.19
+area media_b desvio_b desvio_g circularidade hu(1-7),245,99.19
+area media_b desvio_b desvio_r circularidade hu(1-7),245,99.19
+area media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_b media_g media_r desvio_b hu(1-7),245,99.19
+razao_aspecto media_b media_g desvio_b desvio_g hu(1-7),245,99.19
+razao_aspecto media_b media_g desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_b media_r desvio_b circularidade hu(1-7),245,99.19
+razao_aspecto media_r desvio_b desvio_g desvio_r hu(1-7),245,99.19
+razao_aspecto desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+media_b media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+media_b media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_g desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_b desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_b circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_r desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area media_b desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area media_b desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area media_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area media_r desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_r hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_r desvio_b circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda media_b media_g media_r desvio_r circularidade hu(1-7),245,99.19
+pixels_borda media_b media_g desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda media_b media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda media_b desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda media_g media_r desvio_g desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_g media_r desvio_b hu(1-7),245,99.19
+area razao_aspecto media_b media_g desvio_b desvio_g hu(1-7),245,99.19
+area razao_aspecto media_b media_r desvio_b desvio_g hu(1-7),245,99.19
+area razao_aspecto media_b media_r desvio_b circularidade hu(1-7),245,99.19
+area razao_aspecto media_b desvio_b desvio_g desvio_r hu(1-7),245,99.19
+area razao_aspecto media_b desvio_b desvio_g circularidade hu(1-7),245,99.19
+area razao_aspecto media_b desvio_b desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_g media_r desvio_b desvio_g hu(1-7),245,99.19
+area razao_aspecto media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+area razao_aspecto media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+area media_b desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area media_g media_r desvio_g desvio_r circularidade hu(1-7),245,99.19
+razao_aspecto media_b media_g media_r desvio_b desvio_g hu(1-7),245,99.19
+razao_aspecto media_b media_g media_r desvio_b circularidade hu(1-7),245,99.19
+razao_aspecto media_b media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_b media_g desvio_g desvio_r circularidade hu(1-7),245,99.19
+razao_aspecto media_b media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_g media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_r desvio_b circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_g media_r desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area media_b media_g media_r desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_g desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area media_g media_r desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_r hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_g media_r desvio_b desvio_g hu(1-7),245,99.19
+area razao_aspecto media_b media_g media_r desvio_b circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_g media_r desvio_g desvio_r hu(1-7),245,99.19
+area razao_aspecto media_b media_g media_r desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_g desvio_b desvio_g desvio_r hu(1-7),245,99.19
+area razao_aspecto media_b media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_g media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+area razao_aspecto media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),245,99.19
+razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),245,99.19
+area media_r hu(1-7),244,98.79
+media_r circularidade hu(1-7),244,98.79
+desvio_b desvio_r hu(1-7),244,98.79
+desvio_b circularidade hu(1-7),244,98.79
+pixels_borda area desvio_g hu(1-7),244,98.79
+pixels_borda media_b media_g hu(1-7),244,98.79
+pixels_borda desvio_b desvio_r hu(1-7),244,98.79
+area media_b media_g hu(1-7),244,98.79
+area media_b media_r hu(1-7),244,98.79
+area media_r desvio_b hu(1-7),244,98.79
+area desvio_b desvio_r hu(1-7),244,98.79
+razao_aspecto media_b desvio_g hu(1-7),244,98.79
+razao_aspecto media_r circularidade hu(1-7),244,98.79
+razao_aspecto desvio_b desvio_r hu(1-7),244,98.79
+razao_aspecto desvio_b circularidade hu(1-7),244,98.79
+media_b media_g media_r hu(1-7),244,98.79
+media_b media_g desvio_g hu(1-7),244,98.79
+media_b desvio_b desvio_g hu(1-7),244,98.79
+media_g desvio_g desvio_r hu(1-7),244,98.79
+media_r desvio_b desvio_g hu(1-7),244,98.79
+media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_r hu(1-7),244,98.79
+pixels_borda area media_b desvio_g hu(1-7),244,98.79
+pixels_borda area media_r desvio_b hu(1-7),244,98.79
+pixels_borda area media_r circularidade hu(1-7),244,98.79
+pixels_borda area desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda area desvio_g circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_g hu(1-7),244,98.79
+pixels_borda razao_aspecto desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda media_b media_r desvio_r hu(1-7),244,98.79
+pixels_borda media_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_g desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda media_r desvio_r circularidade hu(1-7),244,98.79
+area razao_aspecto media_b media_g hu(1-7),244,98.79
+area razao_aspecto media_r desvio_b hu(1-7),244,98.79
+area razao_aspecto desvio_b desvio_r hu(1-7),244,98.79
+area media_b media_g circularidade hu(1-7),244,98.79
+area media_b media_r desvio_r hu(1-7),244,98.79
+area media_g desvio_b desvio_g hu(1-7),244,98.79
+area media_r desvio_b circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r hu(1-7),244,98.79
+razao_aspecto media_b media_g desvio_g hu(1-7),244,98.79
+razao_aspecto media_b media_r desvio_b hu(1-7),244,98.79
+razao_aspecto media_b desvio_b desvio_g hu(1-7),244,98.79
+razao_aspecto media_g desvio_b desvio_g hu(1-7),244,98.79
+razao_aspecto media_g desvio_g desvio_r hu(1-7),244,98.79
+razao_aspecto media_r desvio_b desvio_g hu(1-7),244,98.79
+media_b media_g media_r desvio_g hu(1-7),244,98.79
+media_b media_g media_r circularidade hu(1-7),244,98.79
+media_b media_r desvio_b circularidade hu(1-7),244,98.79
+media_g desvio_g desvio_r circularidade hu(1-7),244,98.79
+media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r hu(1-7),244,98.79
+pixels_borda area media_b media_r desvio_r hu(1-7),244,98.79
+pixels_borda area media_b desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda area media_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda area media_r desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_r desvio_b hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_g hu(1-7),244,98.79
+pixels_borda media_b media_g desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda media_b media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda media_b media_r desvio_b circularidade hu(1-7),244,98.79
+pixels_borda media_b media_r desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_b desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_b desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_g desvio_b desvio_g circularidade hu(1-7),244,98.79
+area razao_aspecto media_b media_g desvio_r hu(1-7),244,98.79
+area razao_aspecto media_b media_g circularidade hu(1-7),244,98.79
+area razao_aspecto media_r desvio_b circularidade hu(1-7),244,98.79
+area media_b media_g media_r desvio_b hu(1-7),244,98.79
+area media_b media_g media_r desvio_g hu(1-7),244,98.79
+area media_b media_g desvio_b desvio_g hu(1-7),244,98.79
+area media_b media_g desvio_r circularidade hu(1-7),244,98.79
+area media_b media_r desvio_b circularidade hu(1-7),244,98.79
+area media_b media_r desvio_g desvio_r hu(1-7),244,98.79
+area media_b desvio_b desvio_g desvio_r hu(1-7),244,98.79
+area media_g media_r desvio_g desvio_r hu(1-7),244,98.79
+area media_g desvio_b desvio_g circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r desvio_g hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_r desvio_b desvio_g hu(1-7),244,98.79
+razao_aspecto media_b media_r desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b desvio_b desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_g media_r desvio_b desvio_g hu(1-7),244,98.79
+razao_aspecto media_g media_r desvio_b circularidade hu(1-7),244,98.79
+razao_aspecto media_g media_r desvio_g desvio_r hu(1-7),244,98.79
+razao_aspecto media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+razao_aspecto media_g desvio_b desvio_g circularidade hu(1-7),244,98.79
+razao_aspecto media_g desvio_b desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_g desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+media_b media_g media_r desvio_b circularidade hu(1-7),244,98.79
+media_b media_g media_r desvio_g circularidade hu(1-7),244,98.79
+media_g media_r desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_r desvio_b hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r desvio_b hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r desvio_g hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r desvio_r hu(1-7),244,98.79
+pixels_borda area media_b media_g desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda area media_b media_g desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area media_b media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area media_b media_r desvio_b circularidade hu(1-7),244,98.79
+pixels_borda area media_b media_r desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda area media_b desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area media_g media_r desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda area media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g circularidade,244,98.79
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b circularidade hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_b media_g desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_b media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_b media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_g media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+pixels_borda media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_g desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+area razao_aspecto media_b media_g media_r desvio_r hu(1-7),244,98.79
+area razao_aspecto media_b media_g desvio_b desvio_r hu(1-7),244,98.79
+area razao_aspecto media_b media_g desvio_r circularidade hu(1-7),244,98.79
+area razao_aspecto media_b media_r desvio_b desvio_r hu(1-7),244,98.79
+area razao_aspecto media_g media_r desvio_b circularidade hu(1-7),244,98.79
+area razao_aspecto media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+area media_b media_g media_r desvio_b desvio_g hu(1-7),244,98.79
+area media_b media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+area media_b media_g media_r desvio_b circularidade hu(1-7),244,98.79
+area media_b media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+area media_b media_g desvio_b desvio_g circularidade hu(1-7),244,98.79
+area media_g desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r desvio_g circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+razao_aspecto media_b media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_r desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+razao_aspecto media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_g media_r desvio_g desvio_r circularidade hu(1-7),244,98.79
+media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g media_r desvio_b circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r desvio_b desvio_g hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r desvio_b circularidade hu(1-7),244,98.79
+pixels_borda area media_b media_g desvio_b desvio_g circularidade hu(1-7),244,98.79
+pixels_borda area media_b media_g desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area media_b media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda area media_b media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area media_g desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+area razao_aspecto media_b media_g media_r desvio_b desvio_r hu(1-7),244,98.79
+area razao_aspecto media_b media_g desvio_b desvio_r circularidade hu(1-7),244,98.79
+area razao_aspecto media_b media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+area razao_aspecto media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+area razao_aspecto media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+area media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+area media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+area media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+area media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area media_b media_g media_r desvio_b desvio_g circularidade hu(1-7),244,98.79
+pixels_borda area media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),244,98.79
+area razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade hu(1-7),244,98.79
+area media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),244,98.79
+desvio_b hu(1-7),243,98.38
+razao_aspecto desvio_b hu(1-7),243,98.38
+razao_aspecto desvio_g circularidade,243,98.38
+media_b media_r hu(1-7),243,98.38
+media_b desvio_g hu(1-7),243,98.38
+pixels_borda area media_r hu(1-7),243,98.38
+pixels_borda media_g media_r hu(1-7),243,98.38
+pixels_borda desvio_b circularidade hu(1-7),243,98.38
+area desvio_b circularidade hu(1-7),243,98.38
+razao_aspecto media_b media_r hu(1-7),243,98.38
+media_b media_r circularidade hu(1-7),243,98.38
+media_g desvio_b desvio_g hu(1-7),243,98.38
+pixels_borda area media_b media_r hu(1-7),243,98.38
+pixels_borda area media_g media_r hu(1-7),243,98.38
+pixels_borda area desvio_b desvio_r hu(1-7),243,98.38
+pixels_borda razao_aspecto media_g media_r hu(1-7),243,98.38
+pixels_borda razao_aspecto desvio_b circularidade hu(1-7),243,98.38
+pixels_borda media_b media_g desvio_r hu(1-7),243,98.38
+pixels_borda media_b media_r desvio_b hu(1-7),243,98.38
+pixels_borda media_g media_r desvio_b hu(1-7),243,98.38
+pixels_borda media_g media_r circularidade hu(1-7),243,98.38
+pixels_borda media_g desvio_b desvio_r hu(1-7),243,98.38
+area razao_aspecto desvio_b circularidade hu(1-7),243,98.38
+area media_g media_r circularidade hu(1-7),243,98.38
+razao_aspecto media_b media_r desvio_g hu(1-7),243,98.38
+razao_aspecto media_b media_r desvio_r hu(1-7),243,98.38
+razao_aspecto media_b media_r circularidade hu(1-7),243,98.38
+razao_aspecto media_b desvio_g desvio_r hu(1-7),243,98.38
+razao_aspecto media_g desvio_b desvio_r hu(1-7),243,98.38
+media_b media_g media_r desvio_b hu(1-7),243,98.38
+media_b media_g desvio_b desvio_g hu(1-7),243,98.38
+media_b media_r desvio_g circularidade hu(1-7),243,98.38
+media_b media_r desvio_r circularidade hu(1-7),243,98.38
+media_b desvio_g desvio_r circularidade hu(1-7),243,98.38
+media_g media_r desvio_g desvio_r hu(1-7),243,98.38
+media_g desvio_b desvio_g desvio_r hu(1-7),243,98.38
+media_g desvio_b desvio_g circularidade hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_g media_r hu(1-7),243,98.38
+pixels_borda area razao_aspecto desvio_b circularidade hu(1-7),243,98.38
+pixels_borda area media_b media_r desvio_g hu(1-7),243,98.38
+pixels_borda area media_b media_r circularidade hu(1-7),243,98.38
+pixels_borda area media_g media_r circularidade hu(1-7),243,98.38
+pixels_borda area media_g desvio_b desvio_r hu(1-7),243,98.38
+pixels_borda area media_r desvio_r circularidade hu(1-7),243,98.38
+pixels_borda razao_aspecto media_g media_r desvio_b hu(1-7),243,98.38
+pixels_borda razao_aspecto media_g media_r circularidade hu(1-7),243,98.38
+pixels_borda razao_aspecto media_g desvio_b desvio_r hu(1-7),243,98.38
+pixels_borda media_b media_g media_r desvio_r hu(1-7),243,98.38
+pixels_borda media_b media_g desvio_b desvio_r hu(1-7),243,98.38
+pixels_borda media_b media_g desvio_b circularidade hu(1-7),243,98.38
+pixels_borda media_b media_r desvio_b desvio_g hu(1-7),243,98.38
+pixels_borda media_g media_r desvio_b desvio_g hu(1-7),243,98.38
+pixels_borda media_g media_r desvio_b circularidade hu(1-7),243,98.38
+pixels_borda media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+area razao_aspecto media_b desvio_b desvio_r hu(1-7),243,98.38
+area razao_aspecto media_g media_r circularidade hu(1-7),243,98.38
+area razao_aspecto media_g desvio_b desvio_r hu(1-7),243,98.38
+area media_b media_g desvio_b desvio_r hu(1-7),243,98.38
+area media_g media_r desvio_b desvio_g hu(1-7),243,98.38
+area media_g desvio_b desvio_g desvio_r hu(1-7),243,98.38
+area media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+razao_aspecto media_b media_g desvio_b desvio_g circularidade,243,98.38
+razao_aspecto media_b media_g desvio_b desvio_r hu(1-7),243,98.38
+razao_aspecto media_b media_g desvio_g desvio_r hu(1-7),243,98.38
+razao_aspecto media_b media_r desvio_b desvio_r hu(1-7),243,98.38
+razao_aspecto media_b media_r desvio_g desvio_r hu(1-7),243,98.38
+razao_aspecto media_b media_r desvio_g circularidade hu(1-7),243,98.38
+razao_aspecto media_g media_r desvio_b desvio_g circularidade,243,98.38
+media_b media_g media_r desvio_b desvio_g hu(1-7),243,98.38
+media_b media_g media_r desvio_r circularidade hu(1-7),243,98.38
+media_b media_g desvio_b desvio_g desvio_r hu(1-7),243,98.38
+media_b media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+media_b media_r desvio_b desvio_r circularidade hu(1-7),243,98.38
+media_b media_r desvio_g desvio_r circularidade hu(1-7),243,98.38
+media_g media_r desvio_b desvio_g circularidade hu(1-7),243,98.38
+media_g desvio_b desvio_g desvio_r circularidade hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_b media_g desvio_b hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_b desvio_b desvio_r hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_g media_r desvio_b hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_g media_r circularidade hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_g desvio_b desvio_r hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_r desvio_r circularidade hu(1-7),243,98.38
+pixels_borda area media_b media_g desvio_b circularidade hu(1-7),243,98.38
+pixels_borda area media_b media_r desvio_b desvio_g hu(1-7),243,98.38
+pixels_borda area media_g media_r desvio_b desvio_g hu(1-7),243,98.38
+pixels_borda area media_g media_r desvio_b desvio_r hu(1-7),243,98.38
+pixels_borda area media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+pixels_borda razao_aspecto media_b media_g desvio_b circularidade hu(1-7),243,98.38
+pixels_borda razao_aspecto media_g media_r desvio_b circularidade hu(1-7),243,98.38
+pixels_borda razao_aspecto media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+pixels_borda media_b media_r desvio_b desvio_g circularidade hu(1-7),243,98.38
+pixels_borda media_g media_r desvio_b desvio_g desvio_r hu(1-7),243,98.38
+area razao_aspecto media_b media_g desvio_b desvio_g circularidade,243,98.38
+area razao_aspecto media_g media_r desvio_b desvio_r hu(1-7),243,98.38
+area razao_aspecto media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+area media_b media_g media_r desvio_g desvio_r hu(1-7),243,98.38
+area media_b media_g media_r desvio_r circularidade hu(1-7),243,98.38
+area media_b media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+area media_b media_r desvio_b desvio_g circularidade hu(1-7),243,98.38
+area media_b media_r desvio_b desvio_r circularidade hu(1-7),243,98.38
+area media_g media_r desvio_b desvio_g desvio_r hu(1-7),243,98.38
+area media_g media_r desvio_b desvio_g circularidade hu(1-7),243,98.38
+area media_g media_r desvio_b desvio_r circularidade hu(1-7),243,98.38
+razao_aspecto media_b media_g media_r desvio_g desvio_r hu(1-7),243,98.38
+razao_aspecto media_b media_g media_r desvio_r circularidade hu(1-7),243,98.38
+razao_aspecto media_b media_g desvio_b desvio_r circularidade hu(1-7),243,98.38
+razao_aspecto media_b media_r desvio_b desvio_g desvio_r hu(1-7),243,98.38
+media_b media_g media_r desvio_g desvio_r circularidade hu(1-7),243,98.38
+media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),243,98.38
+media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b circularidade,243,98.38
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g circularidade,243,98.38
+pixels_borda area razao_aspecto media_b media_g desvio_b circularidade hu(1-7),243,98.38
+pixels_borda area media_b media_r desvio_b desvio_g circularidade hu(1-7),243,98.38
+pixels_borda area media_g media_r desvio_b desvio_g desvio_r hu(1-7),243,98.38
+pixels_borda area media_g media_r desvio_b desvio_g circularidade hu(1-7),243,98.38
+pixels_borda area media_g media_r desvio_b desvio_r circularidade hu(1-7),243,98.38
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade,243,98.38
+area media_b media_r desvio_b desvio_g desvio_r circularidade hu(1-7),243,98.38
+area media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),243,98.38
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade,243,98.38
+pixels_borda area media_g media_r desvio_b desvio_g desvio_r circularidade hu(1-7),243,98.38
+razao_aspecto circularidade hu(1-7),242,97.98
+media_r desvio_b hu(1-7),242,97.98
+pixels_borda media_r desvio_r hu(1-7),242,97.98
+area media_g media_r hu(1-7),242,97.98
+razao_aspecto media_r desvio_b hu(1-7),242,97.98
+razao_aspecto desvio_b desvio_g circularidade,242,97.98
+razao_aspecto desvio_g desvio_r circularidade,242,97.98
+media_b media_r desvio_b hu(1-7),242,97.98
+media_b media_r desvio_g hu(1-7),242,97.98
+media_b media_r desvio_r hu(1-7),242,97.98
+media_b desvio_g desvio_r hu(1-7),242,97.98
+media_g media_r circularidade hu(1-7),242,97.98
+media_g desvio_b desvio_r hu(1-7),242,97.98
+media_r desvio_b circularidade hu(1-7),242,97.98
+pixels_borda area media_r desvio_r hu(1-7),242,97.98
+pixels_borda area desvio_b circularidade hu(1-7),242,97.98
+pixels_borda razao_aspecto media_g desvio_b hu(1-7),242,97.98
+pixels_borda media_b desvio_b desvio_r hu(1-7),242,97.98
+pixels_borda media_g desvio_b circularidade hu(1-7),242,97.98
+area razao_aspecto media_g media_r hu(1-7),242,97.98
+area razao_aspecto media_r desvio_g circularidade,242,97.98
+area media_b media_r desvio_b hu(1-7),242,97.98
+area media_g desvio_b desvio_r hu(1-7),242,97.98
+area media_r desvio_r circularidade hu(1-7),242,97.98
+razao_aspecto media_b desvio_b circularidade hu(1-7),242,97.98
+razao_aspecto media_g media_r desvio_b circularidade,242,97.98
+razao_aspecto media_g media_r desvio_b hu(1-7),242,97.98
+razao_aspecto media_g media_r circularidade hu(1-7),242,97.98
+razao_aspecto media_r desvio_b circularidade hu(1-7),242,97.98
+media_b media_g desvio_b desvio_r hu(1-7),242,97.98
+media_b media_g desvio_b circularidade hu(1-7),242,97.98
+media_b media_g desvio_g desvio_r hu(1-7),242,97.98
+media_b media_r desvio_b desvio_g hu(1-7),242,97.98
+media_b desvio_b desvio_g desvio_r hu(1-7),242,97.98
+media_b desvio_b desvio_r circularidade hu(1-7),242,97.98
+media_g media_r desvio_b desvio_g hu(1-7),242,97.98
+media_g media_r desvio_b circularidade hu(1-7),242,97.98
+media_g desvio_b desvio_r circularidade hu(1-7),242,97.98
+pixels_borda area razao_aspecto media_g desvio_b hu(1-7),242,97.98
+pixels_borda area media_b media_g desvio_b hu(1-7),242,97.98
+pixels_borda area media_b media_r desvio_b hu(1-7),242,97.98
+pixels_borda area media_b desvio_b desvio_r hu(1-7),242,97.98
+pixels_borda area media_g media_r desvio_b hu(1-7),242,97.98
+pixels_borda area media_g desvio_b circularidade hu(1-7),242,97.98
+pixels_borda razao_aspecto media_b media_g desvio_b hu(1-7),242,97.98
+pixels_borda razao_aspecto media_b desvio_b desvio_r hu(1-7),242,97.98
+pixels_borda razao_aspecto media_g media_r desvio_r hu(1-7),242,97.98
+pixels_borda razao_aspecto media_g desvio_b circularidade hu(1-7),242,97.98
+pixels_borda media_g media_r desvio_r circularidade hu(1-7),242,97.98
+area razao_aspecto media_b media_g desvio_b hu(1-7),242,97.98
+area razao_aspecto media_g media_r desvio_b hu(1-7),242,97.98
+area razao_aspecto media_g desvio_b circularidade hu(1-7),242,97.98
+area razao_aspecto media_r desvio_r circularidade hu(1-7),242,97.98
+area media_b media_g media_r desvio_r hu(1-7),242,97.98
+area media_b media_r desvio_b desvio_g hu(1-7),242,97.98
+area media_b media_r desvio_b desvio_r hu(1-7),242,97.98
+area media_g media_r desvio_b desvio_r hu(1-7),242,97.98
+area media_g media_r desvio_b circularidade hu(1-7),242,97.98
+razao_aspecto media_b media_g media_r desvio_r hu(1-7),242,97.98
+razao_aspecto media_b media_g desvio_b circularidade hu(1-7),242,97.98
+razao_aspecto media_b desvio_b desvio_g desvio_r hu(1-7),242,97.98
+razao_aspecto media_g media_r desvio_b desvio_r circularidade,242,97.98
+razao_aspecto media_g media_r desvio_b desvio_r hu(1-7),242,97.98
+media_b media_g media_r desvio_b desvio_r hu(1-7),242,97.98
+media_b media_g desvio_g desvio_r circularidade hu(1-7),242,97.98
+media_b desvio_b desvio_g desvio_r circularidade hu(1-7),242,97.98
+media_g media_r desvio_b desvio_g desvio_r hu(1-7),242,97.98
+media_g media_r desvio_b desvio_r circularidade hu(1-7),242,97.98
+pixels_borda area razao_aspecto media_g desvio_b circularidade hu(1-7),242,97.98
+pixels_borda area media_g media_r desvio_b circularidade hu(1-7),242,97.98
+pixels_borda razao_aspecto media_b media_g media_r desvio_b circularidade,242,97.98
+pixels_borda razao_aspecto media_g media_r desvio_r circularidade hu(1-7),242,97.98
+area razao_aspecto media_b media_g desvio_b circularidade hu(1-7),242,97.98
+area razao_aspecto media_g media_r desvio_b desvio_g circularidade,242,97.98
+area razao_aspecto media_g media_r desvio_r circularidade hu(1-7),242,97.98
+area razao_aspecto media_g desvio_b desvio_g desvio_r circularidade,242,97.98
+area media_b media_r desvio_b desvio_g desvio_r hu(1-7),242,97.98
+media_b media_g media_r desvio_b desvio_g desvio_r hu(1-7),242,97.98
+circularidade hu(1-7),241,97.57
+area desvio_b hu(1-7),241,97.57
+media_g media_r hu(1-7),241,97.57
+pixels_borda media_g desvio_b hu(1-7),241,97.57
+area razao_aspecto desvio_b hu(1-7),241,97.57
+area media_r desvio_r hu(1-7),241,97.57
+razao_aspecto media_b desvio_g circularidade,241,97.57
+razao_aspecto media_g media_r hu(1-7),241,97.57
+razao_aspecto media_r desvio_g circularidade,241,97.57
+media_b media_g circularidade hu(1-7),241,97.57
+media_b desvio_b circularidade hu(1-7),241,97.57
+pixels_borda area media_g desvio_b hu(1-7),241,97.57
+pixels_borda media_b media_g desvio_b hu(1-7),241,97.57
+pixels_borda media_b desvio_b circularidade hu(1-7),241,97.57
+pixels_borda media_g media_r desvio_r hu(1-7),241,97.57
+area media_b media_g desvio_b hu(1-7),241,97.57
+area media_b media_g desvio_r hu(1-7),241,97.57
+area media_b desvio_b desvio_r hu(1-7),241,97.57
+area media_b desvio_b circularidade hu(1-7),241,97.57
+area media_g media_r desvio_b hu(1-7),241,97.57
+area media_g desvio_b circularidade hu(1-7),241,97.57
+razao_aspecto media_b media_g desvio_b hu(1-7),241,97.57
+razao_aspecto media_b media_g circularidade hu(1-7),241,97.57
+razao_aspecto media_b desvio_b desvio_r hu(1-7),241,97.57
+razao_aspecto media_b desvio_g desvio_r circularidade,241,97.57
+razao_aspecto media_g desvio_b desvio_g circularidade,241,97.57
+razao_aspecto media_r desvio_b desvio_g circularidade,241,97.57
+media_b media_r desvio_g desvio_r hu(1-7),241,97.57
+media_g media_r desvio_b desvio_r hu(1-7),241,97.57
+pixels_borda area media_b desvio_b circularidade hu(1-7),241,97.57
+pixels_borda razao_aspecto media_b media_g media_r circularidade,241,97.57
+pixels_borda razao_aspecto media_b media_g desvio_b circularidade,241,97.57
+pixels_borda razao_aspecto media_b desvio_b circularidade hu(1-7),241,97.57
+pixels_borda razao_aspecto media_g media_r desvio_g circularidade,241,97.57
+pixels_borda razao_aspecto media_g desvio_b desvio_g circularidade,241,97.57
+area razao_aspecto media_b media_r desvio_b circularidade,241,97.57
+area razao_aspecto media_b desvio_b circularidade hu(1-7),241,97.57
+area razao_aspecto media_g media_r desvio_b circularidade,241,97.57
+area razao_aspecto media_g media_r desvio_r hu(1-7),241,97.57
+area razao_aspecto media_g desvio_b desvio_g circularidade,241,97.57
+area razao_aspecto media_r desvio_g desvio_r circularidade,241,97.57
+area media_b media_g desvio_b circularidade hu(1-7),241,97.57
+area media_g media_r desvio_r circularidade hu(1-7),241,97.57
+razao_aspecto media_b media_g media_r desvio_b circularidade,241,97.57
+razao_aspecto media_b media_g desvio_g desvio_r circularidade,241,97.57
+razao_aspecto media_b media_g desvio_r circularidade hu(1-7),241,97.57
+media_b media_g media_r desvio_g desvio_r hu(1-7),241,97.57
+pixels_borda area razao_aspecto media_b desvio_b circularidade hu(1-7),241,97.57
+pixels_borda area razao_aspecto media_g media_r desvio_r hu(1-7),241,97.57
+area razao_aspecto media_b media_g media_r desvio_b circularidade,241,97.57
+area razao_aspecto media_b media_g desvio_b desvio_r circularidade,241,97.57
+area razao_aspecto media_b media_g desvio_g desvio_r circularidade,241,97.57
+area razao_aspecto media_g media_r desvio_g desvio_r circularidade,241,97.57
+razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade,241,97.57
+pixels_borda area razao_aspecto media_g media_r desvio_r circularidade hu(1-7),241,97.57
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade,241,97.57
+area razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade,241,97.57
+area razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade,241,97.57
+razao_aspecto circularidade,240,97.17
+pixels_borda desvio_b hu(1-7),240,97.17
+area razao_aspecto circularidade,240,97.17
+razao_aspecto media_r hu(1-7),240,97.17
+media_b media_g hu(1-7),240,97.17
+pixels_borda razao_aspecto desvio_b hu(1-7),240,97.17
+pixels_borda media_b desvio_b hu(1-7),240,97.17
+area razao_aspecto desvio_g circularidade,240,97.17
+area media_b desvio_b hu(1-7),240,97.17
+razao_aspecto media_b media_g hu(1-7),240,97.17
+razao_aspecto media_b media_r circularidade,240,97.17
+razao_aspecto media_g desvio_g circularidade,240,97.17
+media_b media_g desvio_b hu(1-7),240,97.17
+media_b desvio_b desvio_r hu(1-7),240,97.17
+media_g media_r desvio_b hu(1-7),240,97.17
+pixels_borda razao_aspecto media_b desvio_b hu(1-7),240,97.17
+pixels_borda razao_aspecto media_g desvio_g circularidade,240,97.17
+area razao_aspecto media_b desvio_b hu(1-7),240,97.17
+area razao_aspecto media_g desvio_g circularidade,240,97.17
+area razao_aspecto media_r desvio_r hu(1-7),240,97.17
+area media_g media_r desvio_r hu(1-7),240,97.17
+razao_aspecto media_b media_g desvio_b circularidade,240,97.17
+razao_aspecto media_b media_r desvio_b circularidade,240,97.17
+razao_aspecto media_g desvio_b circularidade hu(1-7),240,97.17
+razao_aspecto media_r desvio_g desvio_r circularidade,240,97.17
+media_b media_g media_r desvio_r hu(1-7),240,97.17
+media_b media_r desvio_b desvio_r hu(1-7),240,97.17
+pixels_borda area razao_aspecto media_g desvio_g circularidade,240,97.17
+pixels_borda area media_g media_r desvio_r hu(1-7),240,97.17
+pixels_borda razao_aspecto media_b media_g desvio_g circularidade,240,97.17
+pixels_borda razao_aspecto media_g media_r desvio_b circularidade,240,97.17
+area razao_aspecto media_b media_g media_r circularidade,240,97.17
+area razao_aspecto media_b media_g desvio_g circularidade,240,97.17
+area razao_aspecto media_b media_g desvio_r circularidade,240,97.17
+area razao_aspecto media_b media_r desvio_g circularidade,240,97.17
+area razao_aspecto media_b media_r desvio_r circularidade,240,97.17
+area razao_aspecto media_b desvio_g desvio_r circularidade,240,97.17
+area razao_aspecto media_g media_r desvio_g circularidade,240,97.17
+area razao_aspecto media_g desvio_b desvio_r circularidade,240,97.17
+area razao_aspecto media_g desvio_g desvio_r circularidade,240,97.17
+media_b media_r desvio_b desvio_g desvio_r hu(1-7),240,97.17
+pixels_borda area razao_aspecto media_b media_g desvio_g circularidade,240,97.17
+pixels_borda area razao_aspecto media_g media_r desvio_b circularidade,240,97.17
+pixels_borda area razao_aspecto media_g media_r desvio_g circularidade,240,97.17
+pixels_borda area media_g media_r desvio_r circularidade hu(1-7),240,97.17
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_r circularidade,240,97.17
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g circularidade,240,97.17
+area razao_aspecto media_b media_g media_r desvio_g circularidade,240,97.17
+area razao_aspecto media_b media_g media_r desvio_r circularidade,240,97.17
+area razao_aspecto media_b media_r desvio_b desvio_g circularidade,240,97.17
+razao_aspecto media_b media_g media_r desvio_b desvio_g circularidade,240,97.17
+razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade,240,97.17
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g circularidade,240,97.17
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_r circularidade,240,97.17
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g circularidade,240,97.17
+media_r hu(1-7),239,96.76
+razao_aspecto desvio_b circularidade,239,96.76
+media_r desvio_r hu(1-7),239,96.76
+area razao_aspecto media_r circularidade,239,96.76
+area razao_aspecto circularidade hu(1-7),239,96.76
+razao_aspecto media_g media_r circularidade,239,96.76
+razao_aspecto media_r desvio_b circularidade,239,96.76
+razao_aspecto media_r desvio_r hu(1-7),239,96.76
+media_g desvio_b circularidade hu(1-7),239,96.76
+media_r desvio_r circularidade hu(1-7),239,96.76
+pixels_borda area razao_aspecto desvio_b hu(1-7),239,96.76
+pixels_borda razao_aspecto media_b media_g circularidade,239,96.76
+pixels_borda razao_aspecto media_g media_r circularidade,239,96.76
+pixels_borda razao_aspecto media_r desvio_g circularidade,239,96.76
+area razao_aspecto media_b media_g circularidade,239,96.76
+area razao_aspecto media_b media_r circularidade,239,96.76
+area razao_aspecto media_b desvio_g circularidade,239,96.76
+area razao_aspecto media_r desvio_b circularidade,239,96.76
+razao_aspecto media_b media_g desvio_g circularidade,239,96.76
+razao_aspecto media_b media_g desvio_r circularidade,239,96.76
+razao_aspecto media_b media_r desvio_r circularidade,239,96.76
+razao_aspecto media_g media_r desvio_g circularidade,239,96.76
+razao_aspecto media_r desvio_r circularidade hu(1-7),239,96.76
+razao_aspecto desvio_b desvio_g desvio_r circularidade,239,96.76
+media_b media_g desvio_r circularidade hu(1-7),239,96.76
+media_g media_r desvio_r circularidade hu(1-7),239,96.76
+pixels_borda area razao_aspecto media_b desvio_b hu(1-7),239,96.76
+pixels_borda area razao_aspecto media_g media_r circularidade,239,96.76
+pixels_borda area razao_aspecto media_r desvio_g circularidade,239,96.76
+pixels_borda razao_aspecto media_b media_r desvio_b circularidade,239,96.76
+area razao_aspecto media_g media_r desvio_r circularidade,239,96.76
+area razao_aspecto media_r desvio_b desvio_g circularidade,239,96.76
+razao_aspecto media_b media_g media_r desvio_g circularidade,239,96.76
+razao_aspecto media_b media_g desvio_b desvio_r circularidade,239,96.76
+razao_aspecto media_b media_r desvio_b desvio_g circularidade,239,96.76
+razao_aspecto media_b media_r desvio_g desvio_r circularidade,239,96.76
+razao_aspecto media_g media_r desvio_r circularidade hu(1-7),239,96.76
+pixels_borda area razao_aspecto media_b media_g media_r circularidade,239,96.76
+pixels_borda area razao_aspecto media_b media_g desvio_b circularidade,239,96.76
+pixels_borda area razao_aspecto media_g desvio_b desvio_g circularidade,239,96.76
+pixels_borda razao_aspecto media_b media_g desvio_g desvio_r circularidade,239,96.76
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g circularidade,239,96.76
+area razao_aspecto media_g media_r desvio_b desvio_r circularidade,239,96.76
+razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade,239,96.76
+razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade,239,96.76
+area razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade,239,96.76
+area razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade,239,96.76
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g desvio_r circularidade,239,96.76
+area circularidade hu(1-7),238,96.36
+razao_aspecto media_b circularidade,238,96.36
+media_b desvio_b hu(1-7),238,96.36
+pixels_borda razao_aspecto circularidade hu(1-7),238,96.36
+area media_g desvio_b hu(1-7),238,96.36
+razao_aspecto media_b desvio_b hu(1-7),238,96.36
+razao_aspecto media_g desvio_b hu(1-7),238,96.36
+razao_aspecto desvio_b desvio_r circularidade,238,96.36
+pixels_borda area razao_aspecto desvio_g circularidade,238,96.36
+pixels_borda area media_b desvio_b hu(1-7),238,96.36
+pixels_borda razao_aspecto media_g desvio_b circularidade,238,96.36
+area razao_aspecto media_g media_r circularidade,238,96.36
+area razao_aspecto media_g desvio_b hu(1-7),238,96.36
+area razao_aspecto desvio_b desvio_g circularidade,238,96.36
+area razao_aspecto desvio_g desvio_r circularidade,238,96.36
+razao_aspecto media_b media_r desvio_g circularidade,238,96.36
+razao_aspecto media_b desvio_b desvio_g circularidade,238,96.36
+razao_aspecto media_g media_r desvio_r hu(1-7),238,96.36
+razao_aspecto media_g desvio_b desvio_r circularidade,238,96.36
+razao_aspecto media_r desvio_b desvio_r circularidade,238,96.36
+pixels_borda razao_aspecto media_b media_g desvio_r circularidade,238,96.36
+pixels_borda razao_aspecto media_g desvio_b desvio_r circularidade,238,96.36
+area razao_aspecto media_b media_g desvio_b circularidade,238,96.36
+razao_aspecto media_b media_g media_r desvio_r circularidade,238,96.36
+razao_aspecto media_b media_r desvio_b desvio_r circularidade,238,96.36
+razao_aspecto media_g desvio_b desvio_g desvio_r circularidade,238,96.36
+pixels_borda razao_aspecto media_b media_g media_r desvio_g circularidade,238,96.36
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_r circularidade,238,96.36
+pixels_borda razao_aspecto media_g media_r desvio_g desvio_r circularidade,238,96.36
+pixels_borda razao_aspecto media_g desvio_b desvio_g desvio_r circularidade,238,96.36
+area razao_aspecto media_b media_r desvio_b desvio_r circularidade,238,96.36
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade,238,96.36
+area razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade,238,96.36
+razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade,238,96.36
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_r circularidade,238,96.36
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade,238,96.36
+pixels_borda area desvio_b hu(1-7),237,95.95
+pixels_borda razao_aspecto desvio_g circularidade,237,95.95
+media_g media_r desvio_r hu(1-7),237,95.95
+pixels_borda media_g desvio_r circularidade hu(1-7),237,95.95
+area razao_aspecto media_b circularidade hu(1-7),237,95.95
+area razao_aspecto media_g desvio_b circularidade,237,95.95
+area razao_aspecto media_r desvio_r circularidade,237,95.95
+area media_g desvio_r circularidade hu(1-7),237,95.95
+razao_aspecto media_b media_g media_r circularidade,237,95.95
+razao_aspecto media_b media_g desvio_r hu(1-7),237,95.95
+pixels_borda area razao_aspecto media_g desvio_b circularidade,237,95.95
+pixels_borda area media_g desvio_r circularidade hu(1-7),237,95.95
+pixels_borda razao_aspecto media_b media_r desvio_g circularidade,237,95.95
+pixels_borda razao_aspecto media_b media_r desvio_r circularidade,237,95.95
+pixels_borda razao_aspecto media_g desvio_g desvio_r circularidade,237,95.95
+pixels_borda razao_aspecto media_g desvio_r circularidade hu(1-7),237,95.95
+pixels_borda razao_aspecto media_r desvio_b desvio_g circularidade,237,95.95
+area razao_aspecto media_g desvio_r circularidade hu(1-7),237,95.95
+razao_aspecto media_g media_r desvio_g desvio_r circularidade,237,95.95
+razao_aspecto media_r desvio_b desvio_g desvio_r circularidade,237,95.95
+pixels_borda area razao_aspecto media_b media_g desvio_r circularidade,237,95.95
+pixels_borda area razao_aspecto media_b media_r desvio_b circularidade,237,95.95
+pixels_borda area razao_aspecto media_g desvio_b desvio_r circularidade,237,95.95
+pixels_borda area razao_aspecto media_g desvio_r circularidade hu(1-7),237,95.95
+pixels_borda razao_aspecto media_b media_g media_r desvio_r circularidade,237,95.95
+area razao_aspecto media_b media_r desvio_g desvio_r circularidade,237,95.95
+area razao_aspecto media_b desvio_b desvio_g desvio_r circularidade,237,95.95
+razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade,237,95.95
+pixels_borda area razao_aspecto media_b media_g media_r desvio_r circularidade,237,95.95
+pixels_borda area razao_aspecto media_b media_g desvio_g desvio_r circularidade,237,95.95
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g circularidade,237,95.95
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_r circularidade,237,95.95
+pixels_borda razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade,237,95.95
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade,237,95.95
+area razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade,237,95.95
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g desvio_r circularidade,237,95.95
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade,237,95.95
+area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r circularidade,237,95.95
+media_g desvio_b hu(1-7),236,95.55
+area razao_aspecto desvio_b circularidade,236,95.55
+razao_aspecto media_b media_g circularidade,236,95.55
+razao_aspecto media_g desvio_b circularidade,236,95.55
+media_b media_g desvio_r hu(1-7),236,95.55
+pixels_borda razao_aspecto media_b media_r circularidade,236,95.55
+pixels_borda razao_aspecto media_g circularidade hu(1-7),236,95.55
+pixels_borda razao_aspecto media_r desvio_b circularidade,236,95.55
+pixels_borda razao_aspecto desvio_b desvio_g circularidade,236,95.55
+razao_aspecto media_b desvio_b desvio_r circularidade,236,95.55
+razao_aspecto media_g media_r desvio_r circularidade,236,95.55
+razao_aspecto media_g desvio_g desvio_r circularidade,236,95.55
+pixels_borda area razao_aspecto media_r desvio_b circularidade,236,95.55
+pixels_borda area razao_aspecto desvio_b desvio_g circularidade,236,95.55
+pixels_borda razao_aspecto media_r desvio_g desvio_r circularidade,236,95.55
+area razao_aspecto media_b desvio_b desvio_r circularidade,236,95.55
+pixels_borda area razao_aspecto media_r desvio_b desvio_g circularidade,236,95.55
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_r circularidade,236,95.55
+area razao_aspecto media_r desvio_b desvio_g desvio_r circularidade,236,95.55
+pixels_borda area razao_aspecto media_g media_r desvio_g desvio_r circularidade,236,95.55
+pixels_borda area razao_aspecto media_g desvio_b desvio_g desvio_r circularidade,236,95.55
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade,236,95.55
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g desvio_r circularidade,236,95.55
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g desvio_r circularidade,236,95.55
+razao_aspecto hu(1-7),235,95.14
+pixels_borda circularidade hu(1-7),235,95.14
+razao_aspecto media_r circularidade,235,95.14
+pixels_borda razao_aspecto media_g hu(1-7),235,95.14
+pixels_borda razao_aspecto media_r circularidade,235,95.14
+pixels_borda media_g circularidade hu(1-7),235,95.14
+razao_aspecto media_b circularidade hu(1-7),235,95.14
+pixels_borda area razao_aspecto media_g media_r,235,95.14
+pixels_borda area razao_aspecto media_r circularidade,235,95.14
+pixels_borda area razao_aspecto circularidade hu(1-7),235,95.14
+pixels_borda area media_g circularidade hu(1-7),235,95.14
+pixels_borda razao_aspecto media_b circularidade hu(1-7),235,95.14
+area razao_aspecto media_g desvio_r hu(1-7),235,95.14
+area razao_aspecto media_g circularidade hu(1-7),235,95.14
+area razao_aspecto desvio_b desvio_r circularidade,235,95.14
+pixels_borda area razao_aspecto media_b media_g circularidade,235,95.14
+pixels_borda area razao_aspecto media_g media_r desvio_g,235,95.14
+pixels_borda area razao_aspecto media_g desvio_r hu(1-7),235,95.14
+pixels_borda area razao_aspecto media_g circularidade hu(1-7),235,95.14
+pixels_borda razao_aspecto media_g media_r desvio_r circularidade,235,95.14
+pixels_borda razao_aspecto desvio_b desvio_g desvio_r circularidade,235,95.14
+area razao_aspecto media_g desvio_b desvio_g desvio_r,235,95.14
+area razao_aspecto media_r desvio_b desvio_r circularidade,235,95.14
+area razao_aspecto desvio_b desvio_g desvio_r circularidade,235,95.14
+razao_aspecto media_b desvio_b desvio_g desvio_r circularidade,235,95.14
+pixels_borda area razao_aspecto media_g media_r desvio_r circularidade,235,95.14
+pixels_borda area razao_aspecto media_r desvio_b desvio_r circularidade,235,95.14
+pixels_borda area razao_aspecto media_r desvio_g desvio_r circularidade,235,95.14
+pixels_borda razao_aspecto media_b media_r desvio_g desvio_r circularidade,235,95.14
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_r circularidade,235,95.14
+pixels_borda area razao_aspecto media_r desvio_b desvio_g desvio_r circularidade,235,95.14
+pixels_borda media_g hu(1-7),234,94.74
+media_b circularidade hu(1-7),234,94.74
+pixels_borda razao_aspecto media_g media_r,234,94.74
+pixels_borda razao_aspecto media_g desvio_g,234,94.74
+pixels_borda media_b circularidade hu(1-7),234,94.74
+area razao_aspecto desvio_b desvio_g,234,94.74
+area media_b circularidade hu(1-7),234,94.74
+area media_g desvio_r hu(1-7),234,94.74
+area media_g circularidade hu(1-7),234,94.74
+razao_aspecto media_g circularidade hu(1-7),234,94.74
+pixels_borda area razao_aspecto media_g desvio_g,234,94.74
+pixels_borda area razao_aspecto media_g hu(1-7),234,94.74
+pixels_borda razao_aspecto media_b media_g desvio_g,234,94.74
+pixels_borda razao_aspecto media_g media_r desvio_g,234,94.74
+pixels_borda razao_aspecto desvio_g desvio_r circularidade,234,94.74
+area razao_aspecto media_g media_r desvio_g,234,94.74
+area razao_aspecto desvio_r circularidade hu(1-7),234,94.74
+pixels_borda razao_aspecto media_b desvio_b desvio_g circularidade,234,94.74
+pixels_borda razao_aspecto media_b desvio_g desvio_r circularidade,234,94.74
+pixels_borda razao_aspecto media_r desvio_b desvio_r circularidade,234,94.74
+area razao_aspecto media_b media_g media_r desvio_b,234,94.74
+area razao_aspecto media_b media_g desvio_b desvio_g,234,94.74
+area razao_aspecto media_b media_r desvio_b desvio_g,234,94.74
+area razao_aspecto media_b media_r desvio_b desvio_r,234,94.74
+area razao_aspecto media_b desvio_b desvio_g circularidade,234,94.74
+area razao_aspecto media_g media_r desvio_b desvio_r,234,94.74
+pixels_borda area razao_aspecto media_b media_r desvio_g circularidade,234,94.74
+pixels_borda area razao_aspecto media_b desvio_b desvio_g circularidade,234,94.74
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g,234,94.74
+pixels_borda area razao_aspecto media_g desvio_g desvio_r circularidade,234,94.74
+pixels_borda razao_aspecto media_b desvio_b desvio_g desvio_r circularidade,234,94.74
+pixels_borda razao_aspecto media_r desvio_b desvio_g desvio_r circularidade,234,94.74
+area razao_aspecto media_b media_g media_r desvio_b desvio_g,234,94.74
+pixels_borda razao_aspecto circularidade,233,94.33
+area media_g hu(1-7),233,94.33
+media_g circularidade hu(1-7),233,94.33
+pixels_borda area circularidade hu(1-7),233,94.33
+pixels_borda razao_aspecto desvio_b circularidade,233,94.33
+area razao_aspecto media_g media_r,233,94.33
+area razao_aspecto media_g desvio_g,233,94.33
+area razao_aspecto media_g hu(1-7),233,94.33
+area razao_aspecto media_r desvio_g,233,94.33
+area desvio_r circularidade hu(1-7),233,94.33
+razao_aspecto media_b desvio_b circularidade,233,94.33
+pixels_borda area media_g desvio_r hu(1-7),233,94.33
+pixels_borda razao_aspecto media_b desvio_g circularidade,233,94.33
+pixels_borda razao_aspecto media_g desvio_r hu(1-7),233,94.33
+pixels_borda razao_aspecto desvio_b desvio_r circularidade,233,94.33
+pixels_borda razao_aspecto desvio_r circularidade hu(1-7),233,94.33
+pixels_borda media_b desvio_r circularidade hu(1-7),233,94.33
+area razao_aspecto media_b media_g media_r,233,94.33
+area razao_aspecto media_b media_g desvio_g,233,94.33
+area razao_aspecto media_b media_r desvio_b,233,94.33
+area razao_aspecto media_g desvio_b desvio_r,233,94.33
+area razao_aspecto media_r desvio_b desvio_g,233,94.33
+area media_b desvio_r circularidade hu(1-7),233,94.33
+pixels_borda area razao_aspecto media_b desvio_g circularidade,233,94.33
+pixels_borda area razao_aspecto media_g desvio_b desvio_r,233,94.33
+pixels_borda area razao_aspecto desvio_g desvio_r circularidade,233,94.33
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g,233,94.33
+pixels_borda razao_aspecto media_b desvio_b desvio_r circularidade,233,94.33
+pixels_borda razao_aspecto media_b desvio_r circularidade hu(1-7),233,94.33
+area razao_aspecto media_b media_g media_r desvio_g,233,94.33
+area razao_aspecto media_b media_g desvio_g desvio_r,233,94.33
+area razao_aspecto media_b desvio_r circularidade hu(1-7),233,94.33
+area razao_aspecto media_r desvio_b desvio_g desvio_r,233,94.33
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g,233,94.33
+pixels_borda area razao_aspecto media_g desvio_b desvio_g desvio_r,233,94.33
+area razao_aspecto media_b media_g desvio_b desvio_g desvio_r,233,94.33
+area razao_aspecto media_b media_r desvio_b desvio_g desvio_r,233,94.33
+area razao_aspecto media_g media_r desvio_b desvio_g desvio_r,233,94.33
+media_b hu(1-7),232,93.93
+razao_aspecto media_b hu(1-7),232,93.93
+pixels_borda area razao_aspecto circularidade,232,93.93
+pixels_borda area media_g hu(1-7),232,93.93
+pixels_borda razao_aspecto desvio_b desvio_g,232,93.93
+razao_aspecto media_r desvio_r circularidade,232,93.93
+razao_aspecto desvio_r circularidade hu(1-7),232,93.93
+pixels_borda razao_aspecto media_r desvio_b desvio_g,232,93.93
+pixels_borda razao_aspecto media_r desvio_r circularidade,232,93.93
+area razao_aspecto media_r desvio_b desvio_r,232,93.93
+pixels_borda area razao_aspecto media_b media_g media_r,232,93.93
+pixels_borda area razao_aspecto media_b media_g desvio_g,232,93.93
+pixels_borda area razao_aspecto media_b media_r circularidade,232,93.93
+pixels_borda area razao_aspecto media_g media_r desvio_b,232,93.93
+pixels_borda area razao_aspecto media_g desvio_b desvio_g,232,93.93
+pixels_borda area razao_aspecto desvio_b desvio_r circularidade,232,93.93
+pixels_borda razao_aspecto media_b media_g media_r desvio_g,232,93.93
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g,232,93.93
+area razao_aspecto media_b media_g desvio_b desvio_r,232,93.93
+pixels_borda area razao_aspecto media_b media_r desvio_r circularidade,232,93.93
+pixels_borda area razao_aspecto media_b desvio_g desvio_r circularidade,232,93.93
+pixels_borda area razao_aspecto media_b desvio_r circularidade hu(1-7),232,93.93
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_r,232,93.93
+pixels_borda area razao_aspecto desvio_b desvio_g desvio_r circularidade,232,93.93
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g,232,93.93
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g,232,93.93
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_g desvio_r,232,93.93
+pixels_borda area razao_aspecto media_b media_r desvio_g desvio_r circularidade,232,93.93
+pixels_borda area razao_aspecto media_g media_r desvio_b desvio_g desvio_r,232,93.93
+hu(1-7),231,93.52
+razao_aspecto media_g circularidade,231,93.52
+desvio_r circularidade hu(1-7),231,93.52
+pixels_borda razao_aspecto media_r desvio_b,231,93.52
+pixels_borda media_g desvio_r hu(1-7),231,93.52
+area razao_aspecto media_g circularidade,231,93.52
+area razao_aspecto desvio_r hu(1-7),231,93.52
+pixels_borda area razao_aspecto media_b hu(1-7),231,93.52
+pixels_borda area razao_aspecto desvio_b circularidade,231,93.52
+pixels_borda area desvio_r circularidade hu(1-7),231,93.52
+pixels_borda razao_aspecto media_b media_g media_r,231,93.52
+pixels_borda razao_aspecto media_g media_r desvio_b,231,93.52
+pixels_borda media_r desvio_b desvio_g circularidade,231,93.52
+area razao_aspecto media_b desvio_r circularidade,231,93.52
+area razao_aspecto media_b desvio_r hu(1-7),231,93.52
+area razao_aspecto media_g desvio_b desvio_g,231,93.52
+razao_aspecto media_b desvio_r circularidade hu(1-7),231,93.52
+pixels_borda area razao_aspecto media_b circularidade hu(1-7),231,93.52
+pixels_borda area razao_aspecto desvio_r circularidade hu(1-7),231,93.52
+pixels_borda area media_b desvio_r circularidade hu(1-7),231,93.52
+pixels_borda razao_aspecto media_b media_g media_r desvio_b,231,93.52
+pixels_borda razao_aspecto media_r desvio_b desvio_g desvio_r,231,93.52
+area razao_aspecto media_b media_g media_r desvio_r,231,93.52
+area razao_aspecto media_b media_r desvio_g desvio_r,231,93.52
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b,231,93.52
+pixels_borda area razao_aspecto media_b media_g desvio_b desvio_r,231,93.52
+pixels_borda area razao_aspecto media_g media_r desvio_g desvio_r,231,93.52
+area razao_aspecto media_b media_g media_r desvio_b desvio_r,231,93.52
+razao_aspecto media_g hu(1-7),230,93.12
+pixels_borda razao_aspecto media_b hu(1-7),230,93.12
+pixels_borda razao_aspecto media_g circularidade,230,93.12
+pixels_borda razao_aspecto desvio_r hu(1-7),230,93.12
+area razao_aspecto media_b hu(1-7),230,93.12
+razao_aspecto media_r desvio_b desvio_g,230,93.12
+media_b desvio_r circularidade hu(1-7),230,93.12
+pixels_borda area razao_aspecto desvio_r hu(1-7),230,93.12
+pixels_borda area media_b circularidade hu(1-7),230,93.12
+pixels_borda razao_aspecto media_r desvio_b desvio_r,230,93.12
+pixels_borda media_b media_g media_r circularidade,230,93.12
+area razao_aspecto media_b media_r desvio_r,230,93.12
+area razao_aspecto media_b desvio_b desvio_r,230,93.12
+area razao_aspecto media_g media_r desvio_b,230,93.12
+area razao_aspecto media_g desvio_g desvio_r,230,93.12
+area media_r desvio_b desvio_g circularidade,230,93.12
+razao_aspecto media_b media_g media_r desvio_b,230,93.12
+razao_aspecto media_b media_g desvio_b desvio_g,230,93.12
+razao_aspecto media_g desvio_r circularidade hu(1-7),230,93.12
+pixels_borda area razao_aspecto media_g desvio_g desvio_r,230,93.12
+pixels_borda area razao_aspecto media_r desvio_b desvio_g,230,93.12
+pixels_borda area razao_aspecto media_r desvio_r circularidade,230,93.12
+pixels_borda area media_r desvio_b desvio_g circularidade,230,93.12
+pixels_borda razao_aspecto media_g desvio_b desvio_g desvio_r,230,93.12
+area razao_aspecto media_b desvio_b desvio_g desvio_r,230,93.12
+area razao_aspecto media_g media_r desvio_b desvio_g,230,93.12
+razao_aspecto media_b media_g media_r desvio_b desvio_g,230,93.12
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g,230,93.12
+pixels_borda area razao_aspecto media_b desvio_b desvio_r circularidade,230,93.12
+pixels_borda area media_b media_g desvio_b desvio_g circularidade,230,93.12
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_g desvio_r,230,93.12
+area razao_aspecto media_b media_g media_r desvio_g desvio_r,230,93.12
+pixels_borda area razao_aspecto media_b desvio_b desvio_g desvio_r circularidade,230,93.12
+area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r,230,93.12
+pixels_borda media_b hu(1-7),229,92.71
+area desvio_r hu(1-7),229,92.71
+media_g desvio_r hu(1-7),229,92.71
+pixels_borda media_r desvio_b circularidade,229,92.71
+pixels_borda desvio_r circularidade hu(1-7),229,92.71
+area media_b desvio_r hu(1-7),229,92.71
+area media_r desvio_b circularidade,229,92.71
+razao_aspecto media_b desvio_b desvio_g,229,92.71
+razao_aspecto media_g desvio_r hu(1-7),229,92.71
+media_g desvio_r circularidade hu(1-7),229,92.71
+pixels_borda area razao_aspecto media_g circularidade,229,92.71
+pixels_borda area razao_aspecto media_r desvio_b,229,92.71
+pixels_borda area razao_aspecto desvio_b desvio_g,229,92.71
+pixels_borda razao_aspecto media_b desvio_r hu(1-7),229,92.71
+pixels_borda razao_aspecto media_g desvio_b desvio_r,229,92.71
+area razao_aspecto media_b media_g desvio_r,229,92.71
+area razao_aspecto media_b desvio_b circularidade,229,92.71
+area media_b media_g media_r circularidade,229,92.71
+area media_g desvio_b desvio_g circularidade,229,92.71
+pixels_borda area razao_aspecto media_b desvio_r hu(1-7),229,92.71
+pixels_borda razao_aspecto media_b media_g desvio_g desvio_r,229,92.71
+pixels_borda media_b media_g media_r desvio_b circularidade,229,92.71
+pixels_borda area razao_aspecto media_r desvio_b desvio_g desvio_r,229,92.71
+pixels_borda media_b media_g media_r desvio_b desvio_g circularidade,229,92.71
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r,229,92.71
+media_g hu(1-7),228,92.31
+pixels_borda desvio_r hu(1-7),228,92.31
+area razao_aspecto hu(1-7),228,92.31
+area media_b hu(1-7),228,92.31
+razao_aspecto media_r desvio_g,228,92.31
+pixels_borda area media_b hu(1-7),228,92.31
+pixels_borda desvio_b desvio_g circularidade,228,92.31
+area razao_aspecto media_b desvio_g,228,92.31
+area razao_aspecto media_r desvio_b,228,92.31
+razao_aspecto media_b media_g desvio_b,228,92.31
+razao_aspecto media_b desvio_r hu(1-7),228,92.31
+pixels_borda razao_aspecto media_b media_g desvio_b,228,92.31
+pixels_borda razao_aspecto media_b media_r desvio_b,228,92.31
+pixels_borda razao_aspecto media_b desvio_b circularidade,228,92.31
+pixels_borda razao_aspecto media_g desvio_b desvio_g,228,92.31
+pixels_borda razao_aspecto media_g desvio_g desvio_r,228,92.31
+pixels_borda media_g desvio_b desvio_g circularidade,228,92.31
+pixels_borda media_r desvio_b desvio_r circularidade,228,92.31
+area razao_aspecto media_b desvio_b desvio_g,228,92.31
+area razao_aspecto media_b desvio_g desvio_r,228,92.31
+area razao_aspecto desvio_b desvio_g desvio_r,228,92.31
+razao_aspecto media_b desvio_b desvio_g desvio_r,228,92.31
+pixels_borda area razao_aspecto media_b desvio_b circularidade,228,92.31
+pixels_borda area razao_aspecto media_g media_r desvio_r,228,92.31
+pixels_borda area media_b media_g media_r circularidade,228,92.31
+pixels_borda area media_g desvio_b desvio_g circularidade,228,92.31
+pixels_borda razao_aspecto media_b media_g media_r desvio_r,228,92.31
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_r,228,92.31
+pixels_borda razao_aspecto media_g media_r desvio_b desvio_r,228,92.31
+pixels_borda media_r desvio_b desvio_g desvio_r circularidade,228,92.31
+pixels_borda area razao_aspecto media_b media_g media_r desvio_r,228,92.31
+pixels_borda area razao_aspecto media_b media_g desvio_g desvio_r,228,92.31
+pixels_borda area media_b media_g media_r desvio_b circularidade,228,92.31
+pixels_borda razao_aspecto media_b media_g desvio_b desvio_g desvio_r,228,92.31
+pixels_borda media_b media_g desvio_b desvio_g desvio_r circularidade,228,92.31
+area media_b media_g desvio_b desvio_g desvio_r circularidade,228,92.31
+pixels_borda area razao_aspecto media_b media_g media_r desvio_b desvio_r,228,92.31
+pixels_borda area media_b media_g media_r desvio_b desvio_g circularidade,228,92.31
+area hu(1-7),227,91.9
+pixels_borda razao_aspecto hu(1-7),227,91.9
+media_b desvio_r hu(1-7),227,91.9
+pixels_borda area desvio_r hu(1-7),227,91.9
+pixels_borda razao_aspecto media_b media_g,227,91.9
+area razao_aspecto desvio_b desvio_r,227,91.9
+razao_aspecto media_b media_r desvio_b,227,91.9
+razao_aspecto media_b desvio_b desvio_r,227,91.9
+pixels_borda area razao_aspecto media_g desvio_b,227,91.9
+pixels_borda razao_aspecto media_b media_g desvio_r,227,91.9
+pixels_borda razao_aspecto media_b desvio_r circularidade,227,91.9
+pixels_borda media_g media_r desvio_b circularidade,227,91.9
+area razao_aspecto media_b media_g desvio_b,227,91.9
+area razao_aspecto media_b media_r desvio_g,227,91.9
+area razao_aspecto media_r desvio_g desvio_r,227,91.9
+area media_g media_r desvio_b circularidade,227,91.9
+razao_aspecto media_b media_r desvio_b desvio_g,227,91.9
+pixels_borda area media_g media_r desvio_b circularidade,227,91.9
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g,227,91.9
+pixels_borda razao_aspecto media_b desvio_b desvio_g desvio_r,227,91.9
+pixels_borda razao_aspecto media_g media_r desvio_g desvio_r,227,91.9
+pixels_borda media_b media_g media_r desvio_r circularidade,227,91.9
+pixels_borda media_b media_g desvio_b desvio_g circularidade,227,91.9
+pixels_borda media_b media_g desvio_b desvio_r circularidade,227,91.9
+pixels_borda media_g media_r desvio_b desvio_g circularidade,227,91.9
+pixels_borda media_g desvio_b desvio_g desvio_r circularidade,227,91.9
+area razao_aspecto media_g media_r desvio_g desvio_r,227,91.9
+area media_b media_g media_r desvio_g circularidade,227,91.9
+area media_b media_g desvio_b desvio_g circularidade,227,91.9
+pixels_borda area media_g media_r desvio_b desvio_g circularidade,227,91.9
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_r,227,91.9
+pixels_borda media_b media_g media_r desvio_b desvio_r circularidade,227,91.9
+area media_b media_g media_r desvio_b desvio_g circularidade,227,91.9
+pixels_borda razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r,227,91.9
+pixels_borda media_b media_g media_r desvio_b desvio_g desvio_r circularidade,227,91.9
+pixels_borda razao_aspecto media_b desvio_g,226,91.5
+pixels_borda razao_aspecto media_r desvio_g,226,91.5
+pixels_borda media_b desvio_r hu(1-7),226,91.5
+area razao_aspecto media_b circularidade,226,91.5
+area media_r desvio_g circularidade,226,91.5
+area desvio_b desvio_g circularidade,226,91.5
+razao_aspecto media_b desvio_r circularidade,226,91.5
+pixels_borda area razao_aspecto media_r desvio_g,226,91.5
+pixels_borda area media_b desvio_r hu(1-7),226,91.5
+pixels_borda razao_aspecto media_b media_r desvio_r,226,91.5
+pixels_borda razao_aspecto media_b desvio_b desvio_g,226,91.5
+pixels_borda razao_aspecto media_g media_r desvio_r,226,91.5
+pixels_borda razao_aspecto desvio_b desvio_g desvio_r,226,91.5
+area razao_aspecto media_g desvio_r circularidade,226,91.5
+area media_r desvio_b desvio_r circularidade,226,91.5
+razao_aspecto media_b media_r desvio_g desvio_r,226,91.5
+razao_aspecto media_g media_r desvio_b desvio_g,226,91.5
+pixels_borda area razao_aspecto media_r desvio_b desvio_r,226,91.5
+pixels_borda razao_aspecto media_b media_r desvio_g desvio_r,226,91.5
+pixels_borda media_b media_g desvio_g desvio_r circularidade,226,91.5
+area media_b media_g media_r desvio_b circularidade,226,91.5
+area media_b media_g desvio_b desvio_r circularidade,226,91.5
+area media_g media_r desvio_b desvio_g circularidade,226,91.5
+area media_r desvio_b desvio_g desvio_r circularidade,226,91.5
+pixels_borda area media_g desvio_b desvio_g desvio_r circularidade,226,91.5
+pixels_borda razao_aspecto media_b media_g media_r desvio_g desvio_r,226,91.5
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_g desvio_r,226,91.5
+pixels_borda media_b media_g media_r desvio_g desvio_r circularidade,226,91.5
+pixels_borda area razao_aspecto media_b media_g media_r desvio_g desvio_r,226,91.5
+pixels_borda hu(1-7),225,91.09
+razao_aspecto desvio_b desvio_g,225,91.09
+razao_aspecto desvio_r circularidade,225,91.09
+pixels_borda razao_aspecto media_g desvio_b,225,91.09
+pixels_borda razao_aspecto desvio_b desvio_r,225,91.09
+area razao_aspecto media_r desvio_r,225,91.09
+area razao_aspecto desvio_r circularidade,225,91.09
+razao_aspecto media_b media_r desvio_r,225,91.09
+razao_aspecto media_g media_r desvio_g,225,91.09
+pixels_borda area razao_aspecto media_b media_g,225,91.09
+pixels_borda area media_r desvio_b circularidade,225,91.09
+pixels_borda razao_aspecto media_b media_r desvio_g,225,91.09
+pixels_borda razao_aspecto media_g desvio_r circularidade,225,91.09
+pixels_borda media_b media_g desvio_g circularidade,225,91.09
+razao_aspecto media_b media_g media_r desvio_g,225,91.09
+media_b media_g desvio_b desvio_g circularidade,225,91.09
+pixels_borda area razao_aspecto media_b media_g desvio_b,225,91.09
+pixels_borda area razao_aspecto media_b media_r desvio_g,225,91.09
+pixels_borda area razao_aspecto media_b desvio_r circularidade,225,91.09
+pixels_borda area razao_aspecto desvio_b desvio_g desvio_r,225,91.09
+pixels_borda area media_g desvio_b desvio_r circularidade,225,91.09
+area media_b media_g desvio_g desvio_r circularidade,225,91.09
+area media_g desvio_b desvio_g desvio_r circularidade,225,91.09
+razao_aspecto media_b media_g desvio_b desvio_g desvio_r,225,91.09
+pixels_borda area media_r desvio_b desvio_g desvio_r circularidade,225,91.09
+area media_b media_g media_r desvio_g desvio_r circularidade,225,91.09
+area razao_aspecto media_r,224,90.69
+razao_aspecto media_r desvio_b,224,90.69
+razao_aspecto desvio_r hu(1-7),224,90.69
+area razao_aspecto media_g desvio_b,224,90.69
+razao_aspecto media_b media_g desvio_g,224,90.69
+razao_aspecto media_b desvio_g desvio_r,224,90.69
+razao_aspecto media_g desvio_b desvio_g,224,90.69
+media_b media_g media_r circularidade,224,90.69
+pixels_borda area razao_aspecto media_b desvio_g,224,90.69
+pixels_borda media_g desvio_b desvio_r circularidade,224,90.69
+area razao_aspecto media_g media_r desvio_r,224,90.69
+area media_g desvio_g desvio_r circularidade,224,90.69
+razao_aspecto media_b media_g media_r desvio_r,224,90.69
+razao_aspecto media_b media_g desvio_g desvio_r,224,90.69
+razao_aspecto media_b media_r desvio_b desvio_r,224,90.69
+pixels_borda area razao_aspecto media_b media_g desvio_r,224,90.69
+pixels_borda area razao_aspecto media_b media_r desvio_b,224,90.69
+pixels_borda area razao_aspecto media_b media_r desvio_r,224,90.69
+pixels_borda area razao_aspecto media_g desvio_r circularidade,224,90.69
+pixels_borda area media_b media_g desvio_g circularidade,224,90.69
+pixels_borda area media_r desvio_b desvio_r circularidade,224,90.69
+pixels_borda razao_aspecto media_b media_r desvio_b desvio_r,224,90.69
+pixels_borda media_b media_g media_r desvio_g circularidade,224,90.69
+pixels_borda media_g media_r desvio_b desvio_r circularidade,224,90.69
+area media_b media_g media_r desvio_r circularidade,224,90.69
+razao_aspecto media_b media_g media_r desvio_b desvio_r,224,90.69
+razao_aspecto media_b media_r desvio_b desvio_g desvio_r,224,90.69
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g,224,90.69
+pixels_borda area media_b media_g media_r desvio_r circularidade,224,90.69
+razao_aspecto media_b media_g media_r desvio_b desvio_g desvio_r,224,90.69
+pixels_borda area media_b media_g desvio_b desvio_g desvio_r circularidade,224,90.69
+pixels_borda area media_g media_r desvio_b desvio_g desvio_r circularidade,224,90.69
+desvio_r hu(1-7),223,90.28
+razao_aspecto media_b desvio_b,223,90.28
+razao_aspecto media_g desvio_g,223,90.28
+pixels_borda area razao_aspecto hu(1-7),223,90.28
+pixels_borda razao_aspecto media_b circularidade,223,90.28
+razao_aspecto media_b media_r desvio_g,223,90.28
+razao_aspecto media_g desvio_r circularidade,223,90.28
+razao_aspecto media_r desvio_g desvio_r,223,90.28
+media_b media_g desvio_g circularidade,223,90.28
+pixels_borda area razao_aspecto desvio_b desvio_r,223,90.28
+pixels_borda razao_aspecto media_b desvio_b desvio_r,223,90.28
+pixels_borda razao_aspecto media_b desvio_g desvio_r,223,90.28
+pixels_borda razao_aspecto media_r desvio_g desvio_r,223,90.28
+pixels_borda media_r desvio_g desvio_r circularidade,223,90.28
+area media_b media_g desvio_g circularidade,223,90.28
+area media_g desvio_b desvio_r circularidade,223,90.28
+area desvio_b desvio_g desvio_r circularidade,223,90.28
+razao_aspecto media_b media_g desvio_b desvio_r,223,90.28
+razao_aspecto media_r desvio_b desvio_g desvio_r,223,90.28
+pixels_borda area razao_aspecto media_b desvio_g desvio_r,223,90.28
+pixels_borda area razao_aspecto media_b media_r desvio_g desvio_r,223,90.28
+pixels_borda area media_b media_g media_r desvio_g circularidade,223,90.28
+pixels_borda area media_g media_r desvio_b desvio_r circularidade,223,90.28
+pixels_borda media_g media_r desvio_b desvio_g desvio_r circularidade,223,90.28
+area media_b media_g media_r desvio_b desvio_r circularidade,223,90.28
+pixels_borda area media_b media_g media_r desvio_g desvio_r circularidade,223,90.28
+area media_b media_g media_r desvio_b desvio_g desvio_r circularidade,223,90.28
+razao_aspecto desvio_b,222,89.88
+pixels_borda area hu(1-7),222,89.88
+pixels_borda desvio_g circularidade,222,89.88
+razao_aspecto media_g media_r,222,89.88
+pixels_borda area razao_aspecto desvio_b,222,89.88
+pixels_borda media_r desvio_g circularidade,222,89.88
+area razao_aspecto media_b media_g,222,89.88
+area razao_aspecto media_b media_r,222,89.88
+area razao_aspecto desvio_g desvio_r,222,89.88
+razao_aspecto media_g media_r desvio_b,222,89.88
+razao_aspecto media_g desvio_g desvio_r,222,89.88
+pixels_borda area razao_aspecto media_b media_r,222,89.88
+pixels_borda area razao_aspecto media_b circularidade,222,89.88
+pixels_borda area media_r desvio_g circularidade,222,89.88
+pixels_borda area desvio_b desvio_g circularidade,222,89.88
+pixels_borda desvio_b desvio_g desvio_r circularidade,222,89.88
+area media_r desvio_g desvio_r circularidade,222,89.88
+razao_aspecto media_g media_r desvio_g desvio_r,222,89.88
+media_b media_g media_r desvio_g circularidade,222,89.88
+pixels_borda area media_b media_r desvio_b circularidade,222,89.88
+pixels_borda area media_g media_r desvio_g circularidade,222,89.88
+pixels_borda media_b media_r desvio_b desvio_g circularidade,222,89.88
+area media_b media_r desvio_b desvio_g circularidade,222,89.88
+razao_aspecto media_b media_g media_r desvio_g desvio_r,222,89.88
+media_b media_g media_r desvio_b desvio_g circularidade,222,89.88
+pixels_borda area media_b media_g desvio_b desvio_r circularidade,222,89.88
+pixels_borda area media_b media_g desvio_g desvio_r circularidade,222,89.88
+pixels_borda area media_b media_r desvio_b desvio_g circularidade,222,89.88
+pixels_borda area media_b media_g media_r desvio_b desvio_g desvio_r circularidade,222,89.88
+pixels_borda razao_aspecto desvio_b,221,89.47
+pixels_borda area desvio_g circularidade,221,89.47
+pixels_borda media_g desvio_b circularidade,221,89.47
+pixels_borda desvio_b desvio_r circularidade,221,89.47
+area desvio_g desvio_r circularidade,221,89.47
+razao_aspecto media_b media_g desvio_r,221,89.47
+pixels_borda media_b media_g desvio_r circularidade,221,89.47
+area media_b media_g desvio_r circularidade,221,89.47
+area media_b media_r desvio_b circularidade,221,89.47
+area media_b media_r desvio_r circularidade,221,89.47
+area media_g media_r desvio_g circularidade,221,89.47
+razao_aspecto media_g desvio_b desvio_g desvio_r,221,89.47
+pixels_borda area razao_aspecto media_b desvio_b desvio_g,221,89.47
+pixels_borda media_b media_r desvio_b desvio_r circularidade,221,89.47
+area media_g media_r desvio_b desvio_r circularidade,221,89.47
+area media_g media_r desvio_g desvio_r circularidade,221,89.47
+media_b media_g media_r desvio_g desvio_r circularidade,221,89.47
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_r,221,89.47
+pixels_borda area media_g media_r desvio_g desvio_r circularidade,221,89.47
+pixels_borda media_b media_r desvio_b desvio_g desvio_r circularidade,221,89.47
+pixels_borda area media_b media_g media_r desvio_b desvio_r circularidade,221,89.47
+pixels_borda razao_aspecto media_r,220,89.07
+area razao_aspecto desvio_b,220,89.07
+area razao_aspecto desvio_g,220,89.07
+area desvio_g circularidade,220,89.07
+razao_aspecto media_b desvio_g,220,89.07
+pixels_borda area razao_aspecto media_r,220,89.07
+pixels_borda desvio_g desvio_r circularidade,220,89.07
+area razao_aspecto media_b desvio_b,220,89.07
+area media_b media_r circularidade,220,89.07
+area media_g media_r circularidade,220,89.07
+area media_g desvio_b circularidade,220,89.07
+pixels_borda area media_g desvio_b circularidade,220,89.07
+pixels_borda media_b media_g desvio_b circularidade,220,89.07
+pixels_borda media_b media_r desvio_b circularidade,220,89.07
+pixels_borda media_g desvio_g desvio_r circularidade,220,89.07
+area media_b media_r desvio_g circularidade,220,89.07
+area media_g media_r desvio_r circularidade,220,89.07
+media_b media_g media_r desvio_b circularidade,220,89.07
+media_b media_g media_r desvio_r circularidade,220,89.07
+pixels_borda area razao_aspecto media_b desvio_b desvio_r,220,89.07
+pixels_borda area razao_aspecto media_r desvio_g desvio_r,220,89.07
+pixels_borda area media_g desvio_g desvio_r circularidade,220,89.07
+pixels_borda area media_r desvio_g desvio_r circularidade,220,89.07
+pixels_borda media_b desvio_b desvio_g desvio_r circularidade,220,89.07
+area media_b media_r desvio_g desvio_r circularidade,220,89.07
+media_b media_g media_r desvio_b desvio_r circularidade,220,89.07
+media_b media_g desvio_b desvio_g desvio_r circularidade,220,89.07
+pixels_borda area razao_aspecto media_b desvio_b desvio_g desvio_r,220,89.07
+area media_b media_r desvio_b desvio_g desvio_r circularidade,220,89.07
+area media_g media_r desvio_b desvio_g desvio_r circularidade,220,89.07
+pixels_borda area razao_aspecto media_b media_r desvio_b desvio_g desvio_r,220,89.07
+pixels_borda razao_aspecto media_g,219,88.66
+area razao_aspecto media_g,219,88.66
+pixels_borda area razao_aspecto media_g,219,88.66
+pixels_borda area razao_aspecto desvio_g,219,88.66
+pixels_borda media_b media_r circularidade,219,88.66
+area desvio_b desvio_r circularidade,219,88.66
+razao_aspecto media_g media_r desvio_r,219,88.66
+razao_aspecto media_r desvio_b desvio_r,219,88.66
+razao_aspecto desvio_b desvio_g desvio_r,219,88.66
+pixels_borda media_g media_r desvio_r circularidade,219,88.66
+media_b media_g desvio_b desvio_r circularidade,219,88.66
+media_b media_g desvio_g desvio_r circularidade,219,88.66
+pixels_borda area media_g media_r desvio_r circularidade,219,88.66
+pixels_borda media_g media_r desvio_g desvio_r circularidade,219,88.66
+area media_b media_r desvio_b desvio_r circularidade,219,88.66
+pixels_borda area media_b media_r desvio_b desvio_r circularidade,219,88.66
+media_b media_g media_r desvio_b desvio_g desvio_r circularidade,219,88.66
+pixels_borda razao_aspecto desvio_g,218,88.26
+razao_aspecto media_g desvio_b,218,88.26
+razao_aspecto desvio_b desvio_r,218,88.26
+pixels_borda razao_aspecto desvio_g desvio_r,218,88.26
+media_g media_r desvio_g circularidade,218,88.26
+pixels_borda area razao_aspecto desvio_g desvio_r,218,88.26
+pixels_borda area desvio_b desvio_r circularidade,218,88.26
+pixels_borda area desvio_g desvio_r circularidade,218,88.26
+area media_b media_g desvio_b circularidade,218,88.26
+razao_aspecto media_g media_r desvio_b desvio_r,218,88.26
+pixels_borda area media_b media_g desvio_b circularidade,218,88.26
+pixels_borda area media_b media_g desvio_r circularidade,218,88.26
+pixels_borda area desvio_b desvio_g desvio_r circularidade,218,88.26
+razao_aspecto media_g media_r desvio_b desvio_g desvio_r,218,88.26
+pixels_borda area media_b media_r desvio_b desvio_g desvio_r circularidade,218,88.26
+area desvio_b circularidade,217,87.85
+pixels_borda razao_aspecto media_b media_r,217,87.85
+pixels_borda razao_aspecto desvio_r circularidade,217,87.85
+razao_aspecto media_g desvio_b desvio_r,217,87.85
+pixels_borda area media_g media_r circularidade,217,87.85
+pixels_borda media_b desvio_b desvio_g circularidade,217,87.85
+pixels_borda media_b desvio_b desvio_r circularidade,217,87.85
+pixels_borda media_g media_r desvio_g circularidade,217,87.85
+media_b media_r desvio_b desvio_g circularidade,217,87.85
+area media_b desvio_b desvio_g desvio_r circularidade,217,87.85
+pixels_borda razao_aspecto media_r desvio_r,216,87.45
+pixels_borda media_g media_r circularidade,216,87.45
+pixels_borda media_r desvio_r circularidade,216,87.45
+area razao_aspecto media_g desvio_r,216,87.45
+area media_g desvio_g circularidade,216,87.45
+razao_aspecto media_b media_g media_r,216,87.45
+media_b media_r desvio_b circularidade,216,87.45
+media_b media_r desvio_g circularidade,216,87.45
+pixels_borda area razao_aspecto desvio_r circularidade,216,87.45
+pixels_borda area media_b media_r circularidade,216,87.45
+area media_b desvio_b desvio_g circularidade,216,87.45
+media_g media_r desvio_b desvio_g circularidade,216,87.45
+pixels_borda area media_b media_r desvio_r circularidade,216,87.45
+pixels_borda media_b media_r desvio_g desvio_r circularidade,216,87.45
+razao_aspecto media_b media_r,215,87.04
+media_b media_r circularidade,215,87.04
+pixels_borda razao_aspecto media_b desvio_b,215,87.04
+pixels_borda media_b media_g circularidade,215,87.04
+pixels_borda media_g desvio_g circularidade,215,87.04
+area media_r desvio_r circularidade,215,87.04
+pixels_borda area razao_aspecto media_r desvio_r,215,87.04
+pixels_borda area media_g desvio_g circularidade,215,87.04
+pixels_borda media_b media_r desvio_g circularidade,215,87.04
+pixels_borda media_b media_r desvio_r circularidade,215,87.04
+pixels_borda area media_b media_r desvio_g circularidade,215,87.04
+pixels_borda area media_b media_r desvio_g desvio_r circularidade,215,87.04
+pixels_borda area media_b desvio_b desvio_g desvio_r circularidade,215,87.04
+razao_aspecto desvio_g,214,86.64
+pixels_borda area razao_aspecto,214,86.64
+media_g media_r circularidade,214,86.64
+area media_b media_g circularidade,214,86.64
+media_b media_g desvio_b circularidade,214,86.64
+pixels_borda area media_r desvio_r circularidade,214,86.64
+pixels_borda media_b desvio_g desvio_r circularidade,214,86.64
+area media_b desvio_b desvio_r circularidade,214,86.64
+media_b desvio_b desvio_g desvio_r circularidade,214,86.64
+media_g media_r desvio_b desvio_r circularidade,214,86.64
+pixels_borda area media_b desvio_b desvio_r circularidade,214,86.64
+razao_aspecto media_r desvio_r,213,86.23
+razao_aspecto desvio_g desvio_r,213,86.23
+media_r desvio_b circularidade,213,86.23
+media_b desvio_b desvio_g circularidade,213,86.23
+media_b desvio_g desvio_r circularidade,213,86.23
+media_b media_r desvio_b desvio_r circularidade,213,86.23
+pixels_borda area media_b desvio_b desvio_g circularidade,213,86.23
+media_b media_r desvio_b desvio_g desvio_r circularidade,213,86.23
+area media_r circularidade,212,85.83
+media_b media_g circularidade,212,85.83
+pixels_borda razao_aspecto media_g desvio_r,212,85.83
+pixels_borda media_b desvio_g circularidade,212,85.83
+media_b media_g desvio_r circularidade,212,85.83
+media_b desvio_b desvio_r circularidade,212,85.83
+media_g media_r desvio_b circularidade,212,85.83
+pixels_borda area razao_aspecto media_g desvio_r,212,85.83
+pixels_borda area media_b desvio_g circularidade,212,85.83
+media_r desvio_b desvio_g desvio_r circularidade,212,85.83
+media_g media_r desvio_b desvio_g desvio_r circularidade,212,85.83
+area razao_aspecto media_b,211,85.43
+razao_aspecto media_b desvio_r,211,85.43
+area razao_aspecto media_b desvio_r,211,85.43
+media_r desvio_b desvio_g circularidade,211,85.43
+media_r desvio_b desvio_r circularidade,211,85.43
+area media_b desvio_g desvio_r circularidade,211,85.43
+pixels_borda area media_b desvio_g desvio_r circularidade,211,85.43
+area razao_aspecto,210,85.02
+razao_aspecto media_r,210,85.02
+pixels_borda desvio_b circularidade,210,85.02
+desvio_b desvio_g circularidade,210,85.02
+pixels_borda area media_r circularidade,210,85.02
+pixels_borda area razao_aspecto media_b desvio_b,210,85.02
+pixels_borda area media_b media_g circularidade,210,85.02
+media_g media_r desvio_g desvio_r circularidade,210,85.02
+pixels_borda media_r circularidade,209,84.62
+razao_aspecto media_b media_g,209,84.62
+pixels_borda area desvio_b circularidade,209,84.62
+pixels_borda area razao_aspecto media_b desvio_r,209,84.62
+pixels_borda razao_aspecto,208,84.21
+media_g media_r desvio_r circularidade,208,84.21
+media_g desvio_b desvio_g desvio_r circularidade,208,84.21
+media_b desvio_g circularidade,207,83.81
+area media_b desvio_g circularidade,207,83.81
+media_b media_r desvio_r circularidade,207,83.81
+media_g desvio_b desvio_g circularidade,207,83.81
+media_g desvio_b desvio_r circularidade,207,83.81
+desvio_b desvio_g desvio_r circularidade,207,83.81
+area razao_aspecto desvio_r,206,83.4
+razao_aspecto media_g desvio_r,206,83.4
+media_r desvio_g desvio_r circularidade,206,83.4
+media_b media_r desvio_g desvio_r circularidade,206,83.4
+pixels_borda razao_aspecto media_b,205,83.0
+pixels_borda razao_aspecto media_b desvio_r,205,83.0
+pixels_borda media_b desvio_b circularidade,204,82.59
+pixels_borda media_g desvio_r circularidade,204,82.59
+pixels_borda area razao_aspecto media_b,203,82.19
+area media_b desvio_b circularidade,203,82.19
+area media_g desvio_r circularidade,203,82.19
+razao_aspecto media_b,202,81.78
+media_r desvio_g circularidade,202,81.78
+pixels_borda area media_g desvio_r circularidade,202,81.78
+pixels_borda area media_b desvio_b circularidade,201,81.38
+media_g desvio_g desvio_r circularidade,200,80.97
+area media_g circularidade,199,80.57
+desvio_g desvio_r circularidade,199,80.57
+pixels_borda area razao_aspecto desvio_r,199,80.57
+media_g desvio_b circularidade,198,80.16
+razao_aspecto desvio_r,196,79.35
+pixels_borda razao_aspecto desvio_r,196,79.35
+pixels_borda media_g circularidade,196,79.35
+desvio_b desvio_r circularidade,196,79.35
+media_g desvio_g circularidade,195,78.95
+media_r desvio_r circularidade,195,78.95
+pixels_borda area media_g circularidade,195,78.95
+pixels_borda media_b desvio_r circularidade,195,78.95
+razao_aspecto,194,78.54
+razao_aspecto media_g,193,78.14
+area media_b desvio_r circularidade,193,78.14
+pixels_borda area media_b desvio_r circularidade,193,78.14
+pixels_borda area media_b media_g desvio_g,192,77.73
+area desvio_r circularidade,191,77.33
+pixels_borda area media_b media_g desvio_g desvio_r,191,77.33
+pixels_borda area media_b media_g desvio_b desvio_g desvio_r,191,77.33
+pixels_borda area media_b media_g media_r desvio_r,190,76.92
+pixels_borda area media_b media_g media_r desvio_g desvio_r,190,76.92
+pixels_borda desvio_r circularidade,189,76.52
+media_b desvio_b circularidade,189,76.52
+pixels_borda area desvio_r circularidade,189,76.52
+pixels_borda area media_g desvio_b desvio_g desvio_r,189,76.52
+desvio_g circularidade,188,76.11
+area media_b circularidade,188,76.11
+pixels_borda area media_b media_g desvio_b desvio_r,188,76.11
+pixels_borda area media_b media_g media_r desvio_b desvio_r,188,76.11
+pixels_borda area media_g media_r desvio_b desvio_g desvio_r,188,76.11
+pixels_borda media_b circularidade,187,75.71
+media_r circularidade,186,75.3
+desvio_b circularidade,186,75.3
+pixels_borda area media_b media_g desvio_r,186,75.3
+pixels_borda area media_g desvio_b desvio_r,186,75.3
+pixels_borda area media_g desvio_g desvio_r,186,75.3
+pixels_borda area media_b media_g media_r desvio_b desvio_g desvio_r,186,75.3
+pixels_borda area media_b circularidade,185,74.9
+pixels_borda area media_b media_g media_r desvio_g,185,74.9
+pixels_borda area media_g media_r desvio_b desvio_r,185,74.9
+pixels_borda area media_r desvio_b desvio_g desvio_r,185,74.9
+pixels_borda media_b media_g media_r desvio_g desvio_r,185,74.9
+media_b desvio_r circularidade,184,74.49
+pixels_borda media_b media_g media_r desvio_r,184,74.49
+pixels_borda area media_b media_g desvio_b desvio_g,184,74.49
+pixels_borda area media_r desvio_b,183,74.09
+pixels_borda area media_b media_g media_r,183,74.09
+pixels_borda area desvio_b desvio_g desvio_r,183,74.09
+pixels_borda media_b media_g desvio_g desvio_r,183,74.09
+pixels_borda media_b media_g desvio_b desvio_g desvio_r,183,74.09
+pixels_borda area media_b media_g media_r desvio_b desvio_g,183,74.09
+pixels_borda media_g desvio_b desvio_r,182,73.68
+pixels_borda area media_g media_r desvio_b,182,73.68
+pixels_borda area media_r desvio_b desvio_g,182,73.68
+pixels_borda media_b media_g desvio_b desvio_r,182,73.68
+pixels_borda media_g desvio_b desvio_g desvio_r,182,73.68
+pixels_borda media_b media_g media_r desvio_b desvio_r,182,73.68
+pixels_borda area desvio_b desvio_g,181,73.28
+pixels_borda area desvio_b desvio_r,181,73.28
+pixels_borda area media_r desvio_b desvio_r,181,73.28
+pixels_borda area media_b media_g media_r desvio_b,181,73.28
+pixels_borda area media_b desvio_b desvio_g desvio_r,181,73.28
+pixels_borda area media_g media_r desvio_b desvio_g,181,73.28
+pixels_borda area media_g media_r desvio_g desvio_r,181,73.28
+pixels_borda media_b media_g media_r desvio_b desvio_g desvio_r,181,73.28
+area circularidade,180,72.87
+pixels_borda area desvio_g desvio_r,180,72.87
+pixels_borda area media_g media_r desvio_g,180,72.87
+pixels_borda area media_g desvio_b desvio_g,180,72.87
+pixels_borda media_r desvio_b desvio_g desvio_r,180,72.87
+pixels_borda area media_b media_r desvio_b desvio_g desvio_r,180,72.87
+pixels_borda area circularidade,179,72.47
+pixels_borda area media_g desvio_g,179,72.47
+pixels_borda area media_b desvio_b desvio_g,179,72.47
+pixels_borda media_b media_g media_r desvio_g,179,72.47
+pixels_borda media_g media_r desvio_b desvio_g desvio_r,179,72.47
+pixels_borda circularidade,178,72.06
+pixels_borda media_b media_g desvio_b desvio_g,178,72.06
+media_g desvio_r circularidade,177,71.66
+pixels_borda area media_b media_r,177,71.66
+pixels_borda media_b media_g desvio_g,177,71.66
+pixels_borda media_b media_g media_r desvio_b,177,71.66
+pixels_borda media_g media_r desvio_b desvio_r,177,71.66
+pixels_borda media_b media_r desvio_b desvio_g desvio_r,177,71.66
+pixels_borda media_g desvio_b desvio_g,176,71.26
+pixels_borda media_r desvio_b desvio_r,176,71.26
+pixels_borda area media_b media_r desvio_g,176,71.26
+pixels_borda area desvio_g,175,70.85
+pixels_borda area media_g media_r,175,70.85
+pixels_borda area media_b media_g desvio_b,175,70.85
+pixels_borda area media_g media_r desvio_r,175,70.85
+pixels_borda area media_b media_r desvio_b desvio_g,175,70.85
+pixels_borda area media_b media_r desvio_g desvio_r,175,70.85
+pixels_borda media_b media_g media_r desvio_b desvio_g,175,70.85
+area media_g media_r desvio_b desvio_g desvio_r,175,70.85
+pixels_borda area media_b desvio_g,174,70.45
+pixels_borda media_b media_g desvio_r,174,70.45
+pixels_borda area media_b desvio_b desvio_r,174,70.45
+pixels_borda area media_b desvio_g desvio_r,174,70.45
+pixels_borda area media_b media_r desvio_b desvio_r,174,70.45
+pixels_borda area media_r desvio_g desvio_r,173,70.04
+pixels_borda media_b media_r desvio_b desvio_r,173,70.04
+pixels_borda media_b desvio_b desvio_g desvio_r,173,70.04
+pixels_borda media_g media_r desvio_b desvio_g,173,70.04
+pixels_borda area media_b media_r desvio_b,172,69.64
+pixels_borda area media_b media_r desvio_r,172,69.64
+pixels_borda media_g media_r desvio_g desvio_r,172,69.64
+area media_b media_g desvio_b desvio_g desvio_r,172,69.64
+media_b circularidade,171,69.23
+pixels_borda media_b desvio_b desvio_r,171,69.23
+pixels_borda media_g media_r desvio_g,171,69.23
+pixels_borda media_r desvio_b desvio_g,171,69.23
+pixels_borda desvio_b desvio_g desvio_r,171,69.23
+area media_g desvio_b desvio_r,171,69.23
+area media_b media_g desvio_b desvio_r,171,69.23
+area media_b media_g desvio_g desvio_r,171,69.23
+area media_g desvio_b desvio_g desvio_r,171,69.23
+area media_r desvio_b desvio_g desvio_r,171,69.23
+area media_b media_g media_r desvio_b desvio_r,171,69.23
+area media_b media_g media_r desvio_b desvio_g desvio_r,171,69.23
+pixels_borda media_r desvio_b,170,68.83
+pixels_borda media_g media_r desvio_b,170,68.83
+pixels_borda area media_g desvio_b,169,68.42
+pixels_borda media_g desvio_g desvio_r,169,68.42
+area media_g media_r desvio_b desvio_r,169,68.42
+pixels_borda area media_r desvio_g,168,68.02
+pixels_borda media_b media_g desvio_b,168,68.02
+pixels_borda media_b media_r desvio_b,168,68.02
+area media_b media_g media_r desvio_g desvio_r,168,68.02
+pixels_borda media_b media_g media_r,167,67.61
+pixels_borda media_b desvio_b desvio_g,167,67.61
+area media_b media_g media_r desvio_r,167,67.61
+area media_g media_r desvio_g desvio_r,167,67.61
+area media_b media_r desvio_b desvio_g desvio_r,167,67.61
+area media_r desvio_b desvio_r,166,67.21
+pixels_borda media_b media_r desvio_b desvio_g,166,67.21
+pixels_borda media_b media_r desvio_g desvio_r,166,67.21
+area media_b media_r desvio_b desvio_r,166,67.21
+desvio_r circularidade,165,66.8
+pixels_borda desvio_b desvio_r,165,66.8
+pixels_borda area media_b media_g,164,66.4
+pixels_borda media_b media_r desvio_r,164,66.4
+pixels_borda media_g media_r desvio_r,164,66.4
+area media_b desvio_b desvio_r,164,66.4
+area media_g desvio_g desvio_r,164,66.4
+pixels_borda area media_g desvio_r,163,65.99
+area media_b media_g desvio_b desvio_g,163,65.99
+area media_b desvio_b desvio_g desvio_r,163,65.99
+media_g circularidade,162,65.59
+pixels_borda desvio_b desvio_g,162,65.59
+area media_b media_g media_r desvio_b,162,65.59
+pixels_borda area media_r desvio_r,161,65.18
+area media_g desvio_b desvio_g,161,65.18
+area desvio_b desvio_g desvio_r,161,65.18
+pixels_borda media_g media_r,160,64.78
+area desvio_b desvio_r,160,64.78
+area media_g media_r desvio_b desvio_g,160,64.78
+area media_b media_g media_r desvio_b desvio_g,160,64.78
+pixels_borda media_g desvio_g,159,64.37
+pixels_borda media_g desvio_b,158,63.97
+pixels_borda media_b media_r desvio_g,158,63.97
+area media_b media_g desvio_g,158,63.97
+area media_g media_r desvio_r,158,63.97
+area media_b media_g media_r desvio_g,158,63.97
+media_b media_g media_r desvio_b desvio_g desvio_r,158,63.97
+pixels_borda area media_r,157,63.56
+pixels_borda area media_b desvio_b,157,63.56
+pixels_borda media_b desvio_g desvio_r,157,63.56
+area media_b media_g desvio_r,157,63.56
+area media_g media_r desvio_g,157,63.56
+media_b media_g media_r desvio_g,157,63.56
+media_b media_g media_r desvio_b desvio_r,157,63.56
+pixels_borda media_b desvio_g,156,63.16
+area media_b media_r desvio_b desvio_g,156,63.16
+area media_b media_r desvio_g desvio_r,156,63.16
+media_b media_g desvio_b desvio_g desvio_r,156,63.16
+pixels_borda area desvio_b,155,62.75
+area media_b media_g desvio_b,155,62.75
+media_g media_r desvio_b desvio_g desvio_r,155,62.75
+pixels_borda media_b media_r,154,62.35
+area media_b media_r desvio_r,154,62.35
+area media_g media_r desvio_b,154,62.35
+media_b media_g desvio_b desvio_r,154,62.35
+media_b media_g desvio_g desvio_r,154,62.35
+media_b media_g media_r desvio_b desvio_g,154,62.35
+media_b media_g media_r desvio_g desvio_r,154,62.35
+area media_r desvio_b desvio_g,153,61.94
+area media_b media_r desvio_b,152,61.54
+media_b media_r desvio_b desvio_g desvio_r,152,61.54
+media_b media_g media_r desvio_b,151,61.13
+media_b desvio_b desvio_g desvio_r,151,61.13
+media_g media_r desvio_b desvio_r,151,61.13
+pixels_borda area media_g,150,60.73
+pixels_borda media_b desvio_b,150,60.73
+area media_g desvio_g,150,60.73
+media_b media_g desvio_g,150,60.73
+area media_b desvio_b desvio_g,150,60.73
+media_b media_g desvio_b desvio_g,150,60.73
+media_b media_r desvio_b desvio_r,150,60.73
+circularidade,149,60.32
+area media_g media_r,149,60.32
+area media_b media_g media_r,149,60.32
+area media_b desvio_g desvio_r,149,60.32
+pixels_borda media_b media_g,148,59.92
+pixels_borda desvio_g desvio_r,148,59.92
+media_b media_g media_r desvio_r,148,59.92
+media_r desvio_b desvio_g desvio_r,148,59.92
+area media_g desvio_b,147,59.51
+area desvio_b desvio_g,145,58.7
+media_g media_r desvio_b,145,58.7
+media_g media_r desvio_b desvio_g,145,58.7
+media_g media_r desvio_g desvio_r,145,58.7
+area media_r desvio_b,144,58.3
+media_r desvio_b desvio_r,144,58.3
+area media_r desvio_g desvio_r,144,58.3
+media_b media_r desvio_b desvio_g,144,58.3
+pixels_borda media_r desvio_g,143,57.89
+media_b media_g media_r,143,57.89
+media_b media_g desvio_r,143,57.89
+media_g media_r desvio_g,143,57.89
+pixels_borda media_r desvio_g desvio_r,143,57.89
+pixels_borda area media_b,142,57.49
+pixels_borda area desvio_r,142,57.49
+area media_b media_r desvio_g,142,57.49
+media_b media_r desvio_g desvio_r,142,57.49
+area media_g desvio_r,141,57.09
+pixels_borda desvio_g,140,56.68
+pixels_borda media_g desvio_r,140,56.68
+area media_b desvio_g,140,56.68
+media_b media_g desvio_b,140,56.68
+pixels_borda area media_b desvio_r,140,56.68
+media_g desvio_b desvio_g desvio_r,140,56.68
+media_b desvio_b desvio_r,138,55.87
+pixels_borda desvio_b,137,55.47
+area desvio_g desvio_r,137,55.47
+area media_b desvio_b,136,55.06
+media_b media_r desvio_g,135,54.66
+media_b desvio_b desvio_g,135,54.66
+media_g desvio_b desvio_r,135,54.66
+area media_r desvio_g,134,54.25
+area media_b media_r,133,53.85
+area media_r desvio_r,132,53.44
+media_b media_r desvio_b,132,53.44
+pixels_borda media_r desvio_r,131,53.04
+media_b media_r desvio_r,131,53.04
+media_g media_r desvio_r,131,53.04
+pixels_borda area,129,52.23
+media_g desvio_b desvio_g,129,52.23
+desvio_b desvio_g desvio_r,129,52.23
+area media_b media_g,128,51.82
+media_b media_r,127,51.42
+media_r desvio_b desvio_g,127,51.42
+area desvio_g,126,51.01
+media_g media_r,126,51.01
+pixels_borda media_b desvio_r,124,50.2
+area desvio_b,123,49.8
+media_b desvio_g desvio_r,121,48.99
+pixels_borda media_r,120,48.58
+area media_r,118,47.77
+media_r desvio_g desvio_r,116,46.96
+pixels_borda media_g,114,46.15
+media_b desvio_g,114,46.15
+media_b desvio_b,111,44.94
+media_g desvio_b,111,44.94
+media_r desvio_b,111,44.94
+desvio_b desvio_g,111,44.94
+media_b media_g,110,44.53
+media_g desvio_g desvio_r,108,43.72
+area media_b desvio_r,107,43.32
+desvio_b desvio_r,106,42.91
+area media_g,105,42.51
+pixels_borda media_b,104,42.11
+media_g desvio_g,104,42.11
+pixels_borda desvio_r,103,41.7
+desvio_g desvio_r,102,41.3
+media_r desvio_g,99,40.08
+area media_b,96,38.87
+media_r desvio_r,90,36.44
+desvio_g,88,35.63
+pixels_borda,85,34.41
+area desvio_r,83,33.6
+media_g desvio_r,81,32.79
+media_r,79,31.98
+desvio_b,79,31.98
+media_b desvio_r,70,28.34
+media_b,63,25.51
+area,62,25.1
+desvio_r,58,23.48
+media_g,55,22.27
