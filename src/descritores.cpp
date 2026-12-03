@@ -1,5 +1,6 @@
 // Calcula descritores de cada folha já catalogada e grava um novo CSV:
-// área, razão de aspecto, média e desvio padrão da cor (B, G, R).
+// área, razão de aspecto, média e desvio padrão da cor (B, G, R) e textura
+// (contraste, homogeneidade e energia da GLCM).
 //
 // Lê analise_folhas.csv (rótulos de catalogar.cpp), refaz o mesmo pipeline e
 // grava analise_folhas_descritores.csv. O CSV original não é alterado.
@@ -7,6 +8,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <cstdlib>
 #include <fstream>
 #include <iostream>
 #include <map>
@@ -29,6 +31,7 @@ const int TAM_EE_extracao_borda = 3;
 const float KB = 0.43f;
 const float KG = 0.68f;
 const float KR = 0.68f;
+const int NIVEIS_GLCM = 16;
 
 const string CSV_ENTRADA = "analise_folhas.csv";
 const string CSV_SAIDA = "analise_folhas_descritores.csv";
@@ -38,6 +41,9 @@ struct Descritores {
     double razao_aspecto;   // eixo maior / eixo menor (>= 1)
     double media[3];        // B, G, R
     double desvio[3];       // B, G, R (populacional)
+    double contraste;       // textura (GLCM)
+    double homogeneidade;
+    double energia;
 };
 
 // Preenche a região delimitada pelo contorno: inunda o lado de fora a partir
@@ -121,6 +127,56 @@ double razaoAspecto(const vector<ponto>& regiao) {
     return max(lado_u, lado_v) / min(lado_u, lado_v);
 }
 
+// Matriz de coocorrência de tons de cinza, com vizinhos a 0°, 45°, 90° e 135°.
+// Só contam os pares com os dois pixels dentro da folha. Cada descritor é a
+// média das quatro direções.
+void calcularTextura(const vector<vector<vector<int>>>& imagem, const vector<ponto>& regiao,
+                     Descritores& d) {
+    int y_min = regiao[0].y, y_max = regiao[0].y;
+    int x_min = regiao[0].x, x_max = regiao[0].x;
+    for (const ponto& p : regiao) {
+        y_min = min(y_min, p.y);
+        y_max = max(y_max, p.y);
+        x_min = min(x_min, p.x);
+        x_max = max(x_max, p.x);
+    }
+
+    // Tom quantizado de cada pixel da folha; -1 = fora. Margem de 1 pixel
+    vector<vector<int>> tom(y_max - y_min + 3, vector<int>(x_max - x_min + 3, -1));
+    for (const ponto& p : regiao) {
+        const vector<int>& bgr = imagem[p.y][p.x];
+        const int cinza = (114 * bgr[0] + 587 * bgr[1] + 299 * bgr[2]) / 1000;
+        tom[p.y - y_min + 1][p.x - x_min + 1] = cinza * NIVEIS_GLCM / 256;
+    }
+
+    const int dy[4] = {0, -1, -1, -1};
+    const int dx[4] = {1, 1, 0, -1};
+    for (int direcao = 0; direcao < 4; direcao++) {
+        vector<vector<double>> glcm(NIVEIS_GLCM, vector<double>(NIVEIS_GLCM, 0.0));
+        double pares = 0.0;
+        for (const ponto& p : regiao) {
+            const int y = p.y - y_min + 1;
+            const int x = p.x - x_min + 1;
+            const int i = tom[y][x];
+            const int j = tom[y + dy[direcao]][x + dx[direcao]];
+            if (j < 0) continue;
+            glcm[i][j]++; // matriz simétrica: conta o par nos dois sentidos
+            glcm[j][i]++;
+            pares += 2.0;
+        }
+        if (pares == 0.0) continue;
+
+        for (int i = 0; i < NIVEIS_GLCM; i++) {
+            for (int j = 0; j < NIVEIS_GLCM; j++) {
+                const double prob = glcm[i][j] / pares;
+                d.contraste += prob * (i - j) * (i - j) / 4.0;
+                d.homogeneidade += prob / (1 + abs(i - j)) / 4.0;
+                d.energia += prob * prob / 4.0;
+            }
+        }
+    }
+}
+
 // A cor é lida da imagem original (sem suavização)
 Descritores calcularDescritores(const vector<vector<vector<int>>>& imagem,
                                 const vector<ponto>& contorno) {
@@ -141,6 +197,7 @@ Descritores calcularDescritores(const vector<vector<vector<int>>>& imagem,
         const double variancia = soma_quadrados / regiao.size() - d.media[canal] * d.media[canal];
         d.desvio[canal] = sqrt(max(0.0, variancia));
     }
+    calcularTextura(imagem, regiao, d);
     return d;
 }
 
@@ -168,7 +225,8 @@ int main() {
 
     ostringstream saida;
     saida << cabecalho
-          << ",area,razao_aspecto,media_b,media_g,media_r,desvio_b,desvio_g,desvio_r\n";
+          << ",area,razao_aspecto,media_b,media_g,media_r,desvio_b,desvio_g,desvio_r"
+          << ",contraste,homogeneidade,energia\n";
 
     size_t total = 0;
     for (const auto& [nome, linhas] : linhas_por_imagem) {
@@ -210,6 +268,7 @@ int main() {
             saida << registro << ',' << d.area << ',' << d.razao_aspecto;
             for (double m : d.media) saida << ',' << m;
             for (double s : d.desvio) saida << ',' << s;
+            saida << ',' << d.contraste << ',' << d.homogeneidade << ',' << d.energia;
             saida << '\n';
             total++;
         }
