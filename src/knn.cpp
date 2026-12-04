@@ -15,8 +15,9 @@
 #include <sstream>
 #include <string>
 #include <vector>
+#include <cmath>
 #include <opencv2/core.hpp>
-#include <opencv2/ml.hpp>
+#include <opencv2/flann.hpp>
 
 using namespace std;
 
@@ -90,25 +91,22 @@ void normalizar(cv::Mat& treino, cv::Mat& teste) {
 
 
 // Voto dos K vizinhos mais próximos, ponderado por 1/distância euclidiana
-// (o KNearest da OpenCV não pondera pela distância, só encontra os vizinhos)
+// (busca exata via flann::LinearIndexParams, retorna distâncias L2 ao quadrado)
 int prever(const cv::Mat& treino, const vector<int>& classes, const cv::Mat& teste) {
-    cv::Mat amostras, respostas;
+    cv::Mat amostras, consulta, indices, distancias; // distâncias ao quadrado
     treino.convertTo(amostras, CV_32F);
-    cv::Mat(classes).convertTo(respostas, CV_32F);
-    const auto knn = cv::ml::KNearest::create();
-    knn->train(amostras, cv::ml::ROW_SAMPLE, respostas);
-
-    cv::Mat consulta, resultado, vizinhos, distancias; // distâncias ao quadrado
     teste.convertTo(consulta, CV_32F);
+
+    cv::flann::Index idx(amostras, cv::flann::LinearIndexParams());
     const int k = min(K, amostras.rows);
-    knn->findNearest(consulta, k, resultado, vizinhos, distancias);
+    idx.knnSearch(consulta, indices, distancias, k);
 
     // Havendo distância zero, apenas as correspondências exatas votam
     const bool ha_exata = distancias.at<float>(0) == 0.0f;
     map<int, double> votos;
     for (int i = 0; i < k; i++) {
         const double dist = sqrt(distancias.at<float>(i));
-        votos[static_cast<int>(vizinhos.at<float>(i))] += ha_exata ? (dist == 0.0) : 1.0 / dist;
+        votos[classes[indices.at<int>(i)]] += ha_exata ? (dist == 0.0) : 1.0 / dist;
     }
 
     // Empate: vence o menor id de classe (como no scikit-learn)
