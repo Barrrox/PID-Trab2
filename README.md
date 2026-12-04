@@ -1,4 +1,4 @@
-# PID 2026 – Parte 01: Analisador de Fronteira de Folhas
+# PID 2026 – Trabalho 2 (Partes 01 e 02): Analisador e Classificador de Folhas
 
 **Autores:** André Franco e Matheus Barros  
 **Disciplina:** Processamento de Imagens Digitais (UNIOESTE Cascavel)  
@@ -13,9 +13,10 @@
 - `src/main2.cpp`: Processamento em lote das 35 imagens, salvando as fronteiras destacadas em `output2/`.
 - `src/catalogar.cpp`: Rotulagem manual da espécie de cada folha, gravada em `analise_folhas.csv`.
 - `src/descritores.cpp`: Acrescenta às folhas catalogadas a média do canal vermelho e os 7 momentos de Hu (OpenCV), gerando `analise_folhas_descritores.csv`.
-- `src/knn.cpp`: Classificação das espécies por KNN (`k = 4`, peso `1/distância`) com validação leave-one-out, gerando `matriz_confusao_knn.csv`.
+- `src/knn.cpp`: Avaliação do classificador KNN (`k = 4`, peso `1/distância`, busca exata via `cv::flann::Index`) com validação leave-one-out, gerando `matriz_confusao_knn.csv`.
+- `src/classificador.cpp`: Pipeline completo da Parte 2 — recebe uma imagem por parâmetro, segmenta as folhas, extrai os descritores e classifica cada folha via KNN, salvando `output/classificacao.bmp`.
+- `src/arvore.cpp` / `src/svm.cpp`: Testes comparativos de outros classificadores (Árvore de Decisão e SVM).
 - `imagens/`: Banco de imagens `.bmp` de entrada.
-- `comparacoes/`: Resultados das comparações entre métodos de classificação e de agrupamento.
 - `parametrosKNN.md`: Parâmetros usados no KNN.
 - `testesDeParametros.md`: Testes de descritores no KNN.
 
@@ -32,6 +33,7 @@ Não é preciso editar o `CMakeLists.txt`: cada programa é um alvo.
 | `Catalogador` | `src/catalogar.cpp` |
 | `Descritores` | `src/descritores.cpp` |
 | `Knn` | `src/knn.cpp` |
+| `Classificador` | `src/classificador.cpp` |
 
 Sem indicar um alvo, todos são compilados. Para compilar apenas um:
 
@@ -43,44 +45,43 @@ cmake --build build --target Knn
 
 ## Compilar e Executar (Windows - PowerShell / CMD)
 
-Requisitos (MSYS2 UCRT64, testado com GCC 16.2.0 e OpenCV 5.0.0). No terminal **MSYS2 UCRT64**:
-
-```bash
-pacman -Syu
-pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-ninja mingw-w64-ucrt-x86_64-pkgconf mingw-w64-ucrt-x86_64-opencv mingw-w64-ucrt-x86_64-qt6-base mingw-w64-ucrt-x86_64-qt6-5compat
-```
-
-Adicione `C:\msys64\ucrt64\bin` ao `PATH`. Os pacotes do Qt6 são necessários para as janelas.
+O `CMakeLists.txt` está configurado para **Visual Studio 2022 (MSVC)** com OpenCV estático em `C:/Users/mathe/opencv/build` (OpenCV 5.0.0 com módulo `flann`). Ajuste `OpenCV_DIR` no `CMakeLists.txt` caso o OpenCV esteja em outro caminho.
 
 ### 1. Configurar o CMake (apenas na 1ª vez ou ao criar a pasta `build`)
 ```powershell
-cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake -S . -B build -G "Visual Studio 17 2022" -A x64
 ```
 
 ### 2. Compilar o projeto
 ```powershell
-cmake --build build
+cmake --build build --config Release
+```
+Para compilar apenas um alvo (ex.: `Classificador`):
+```powershell
+cmake --build build --config Release --target Classificador
 ```
 
 ### 3. Executar (a partir da raiz do projeto)
 ```powershell
-.\build\ContadorFolhas.exe       # pede o caminho de uma imagem, ex.: imagens/IMG_20230504_091510.bmp
-.\build\ContadorFolhasTudo.exe   # processa todas as imagens
-.\build\Catalogador.exe          # rotula as imagens ainda não catalogadas
-.\build\Descritores.exe          # gera analise_folhas_descritores.csv
-.\build\Knn.exe                  # validação deixando uma folha de fora
-.\build\Knn.exe --imagem         # validação deixando uma imagem inteira de fora
+.\build\Release\ContadorFolhas.exe       # pede o caminho de uma imagem, ex.: imagens/IMG_20230504_091510.bmp
+.\build\Release\ContadorFolhasTudo.exe   # processa todas as imagens
+.\build\Release\Catalogador.exe          # rotula as imagens ainda não catalogadas
+.\build\Release\Descritores.exe          # gera analise_folhas_descritores.csv
+.\build\Release\Knn.exe                  # validação deixando uma folha de fora
+.\build\Release\Knn.exe --imagem         # validação deixando uma imagem inteira de fora
+.\build\Release\Classificador.exe imagens\IMG_20230504_090659.bmp  # classifica as folhas de uma imagem
 ```
 
 - **`ContadorFolhas`:** `Enter` passa para a próxima folha, `Espaço` para a próxima imagem, `Esc` encerra e `sair` fecha o programa.
 - **`Catalogador`:** teclas `1` a `6` indicam a espécie (Folhado, Araçá, Quaresmeira, Pessegueiro, Coleus, Uva do mato), `0` ou `R` indica ruído e `Esc` encerra.
-- **`Knn`:** aceita outro CSV e outros atributos: `.\build\Knn.exe [--imagem] [csv] [atributo...]`.
+- **`Knn`:** aceita outro CSV e outros atributos: `.\build\Release\Knn.exe [--imagem] [csv] [atributo...]`.
+- **`Classificador`:** aceita `--sem-janela` (não abre janela) e `--csv <arquivo>` (outro CSV de treino; padrão `analise_folhas_descritores.csv`).
 
 ---
 
 ## Compilar e Executar (Linux)
 
-Requer CMake e OpenCV com o módulo `ml` (usado pelo `Knn`). Estes comandos não foram testados em Linux.
+Requer CMake e OpenCV com o módulo `flann` (usado pelo `Knn` e pelo `Classificador`). Estes comandos não foram testados em Linux.
 
 ### 1. Configurar e compilar
 ```bash
@@ -92,6 +93,7 @@ cmake --build ./build
 ```bash
 ./build/ContadorFolhas
 ./build/Knn --imagem
+./build/Classificador imagens/IMG_20230504_090659.bmp
 ```
 
 ---
