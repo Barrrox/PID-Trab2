@@ -116,7 +116,7 @@ A menor delas é Hu + PB + mR.
 | 36 | 6 | PB, RA, mB, mG, mR, dG + Hu |
 | 37 | 7 | PB, A, RA, mB, mG, mR, dG + Hu |
 
-## 5. Validação aninhada
+## 5. Validação cruzada
 
 | Procedimento de escolha | Máximo na busca | Aninhada |
 |---|---|---|
@@ -144,32 +144,3 @@ Acertos por espécie na validação por imagem:
 - **Folhado × Araçá:** entre os nove originais, os que mais diferem são `desvio_b` (1,35 desvio padrão), `media_g` (0,88) e `desvio_r` (0,87). A área quase não difere (0,08).
 - **Hu** elimina a confusão entre Folhado e Araçá, mas confunde Coleus com Araçá. A cor resolve essa confusão.
 - **Pessegueiro** é o mais fácil: não teve erros em nenhum dos conjuntos da tabela.
-
-## 7. Conclusões
-
-1. A contagem de pixels de fronteira, sozinha, não permite identificar a espécie.
-2. Descritores de forma são os mais informativos neste conjunto, e a cor os complementa.
-3. Mais descritores nem sempre ajudam: acrescentar um descritor pode reduzir a acurácia.
-4. A validação por imagem não ficou sistematicamente abaixo da validação por folha.
-5. **Configuração sugerida:** nove originais + Hu (99,19%), por não depender de escolha entre combinações. Uma alternativa menor é Hu + três médias (98,79%).
-
-Redação sugerida:
-
-> "Com os momentos de Hu fixos, a seleção entre os nove descritores originais obteve 99,19% em validação cruzada aninhada. Os 100% observados na busca em grade são otimistas, pois a combinação foi escolhida nos próprios dados de avaliação."
-
-## 8. Limitações
-
-- Todas as 35 fotos são de um mesmo conjunto. Não há teste com fotos novas, outra iluminação ou outra câmera.
-- Muitas combinações foram avaliadas nos mesmos dados. A decisão de fixar Hu também veio desses resultados, e a validação aninhada não corrige isso.
-- Diferenças de poucas folhas não foram submetidas a teste estatístico.
-- O CSV de descritores foi gerado sem OpenCV, com um substituto temporário que apenas lê BMP. Os descritores antigos saíram idênticos aos anteriores. **Os momentos de Hu não foram conferidos contra outra implementação.**
-- As buscas e as validações aninhadas foram feitas com scripts Python temporários, **não versionados**.
-
-## 9. Como reproduzir um teste
-
-```
-g++ -std=c++17 -O2 -static -o knn src/knn.cpp
-./knn --imagem analise_folhas_descritores.csv pixels_borda media_r hu1 hu2 hu3 hu4 hu5 hu6 hu7
-```
-
-Sem `--imagem`, a validação é por folha. Cada execução sobrescreve `matriz_confusao_knn.csv`. As matrizes de alguns testes estão nos arquivos `matriz_confusao_knn_*.csv`.
